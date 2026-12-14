@@ -5,19 +5,27 @@
      complementan: símbolos, flechas, números, letras chicas.
 
      --red    Lo que se puede tocar o lo que grita. La banda del cierre, el
-              filo de las láminas que se abren, el = de la ecuación, el
-              toggle de la FAQ, la masa izquierda del Hero.
-     --sky    La voz de la marca en reposo. El antetítulo de cada página
-              interior, los números de resultado, el botón del cierre, la
-              masa derecha del Hero.
+              filete del botón, el filo de las láminas que se abren, el = de
+              la ecuación, el toggle de la FAQ, la masa izquierda del Hero y
+              del lavado de las interiores.
+     --sky    La voz de la marca en reposo. La superficie entera del cierre,
+              el antetítulo de cada página interior, los números de
+              resultado, la masa derecha del Hero y del lavado.
      --yellow Símbolos, flechas, números de sección y letras chicas SOBRE
               NEGRO. Da 12.97:1 ahí, donde el rojo sólo llega a 4.03:1.
-     --green  El mismo trabajo SOBRE BLANCO, donde el celeste no se ve
-              (1.74:1) y el verde da 12.75:1. Es el espejo del amarillo.
+     --green  El mismo trabajo sobre las superficies CLARAS —el celeste del
+              cierre y el blanco de FOCO—, donde el celeste no se ve. Da
+              12.75:1 sobre blanco y 7.3:1 sobre celeste. Espejo del amarillo.
 
      La regla detrás de ese reparto es física, no gusto: el celeste es claro
      y sólo funciona sobre negro; el verde es oscuro y sólo funciona sobre
-     blanco. Cada uno en la superficie que no es la suya desaparece. */
+     claro. Cada uno en la superficie que no es la suya desaparece.
+
+     Y la regla que no se negocia: amarillo y verde NO son superficie. Nunca
+     van de fondo, ni siquiera difuminados. El fondo son el negro, el blanco,
+     el rojo y el celeste, y nada más. La masa de profundidad del Hero fue
+     verde inglés durante un rato y se leía como una banda verdosa en el pie
+     de la pantalla: un quinto color de fondo que la marca no tiene. */
   --red: #e83227;
   --sky: #afc0e6;
   --yellow: #e9e55c;

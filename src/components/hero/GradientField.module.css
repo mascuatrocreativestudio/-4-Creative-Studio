@@ -87,9 +87,15 @@
     radial-gradient(closest-side at 30% 76%, rgba(198, 212, 240, 0.55), rgba(175, 192, 230, 0) 72%);
 }
 
-/* 3 — profundidad en verde inglés.
-   Única masa que NO va en screen: se pinta encima y oscurece. Baja de 0.6 a
-   0.42 porque a 0.6 apagaba la mitad inferior de las dos masas de color. */
+/* 3 — profundidad, en negro.
+   Única masa que NO va en screen: se pinta encima y oscurece la mitad
+   inferior de las otras dos, que es lo que le da fondo al titular.
+
+   Era verde inglés, y eso estaba mal: el verde es complementario —símbolos,
+   flechas, números, letras chicas— y acá estaba haciendo de superficie. Se
+   leía como una banda verdosa cruzando el pie del encuadre, o sea un tercer
+   color de fondo que la marca no tiene. En negro hace exactamente el mismo
+   trabajo compositivo sin agregar tono: es una sombra, no un color. */
 .deep {
   left: -12%;
   bottom: -34%;
@@ -97,7 +103,7 @@
   height: 86vh;
   opacity: 0.3;
   background:
-    radial-gradient(closest-side at 50% 38%, rgba(1, 53, 55, 0.95), rgba(1, 53, 55, 0) 76%);
+    radial-gradient(closest-side at 50% 38%, rgba(27, 27, 27, 0.95), rgba(27, 27, 27, 0) 76%);
 }
 
 @media (max-width: 860px) {
