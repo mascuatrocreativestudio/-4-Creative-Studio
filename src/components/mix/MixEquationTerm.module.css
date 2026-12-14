@@ -27,8 +27,11 @@
   color: var(--sky);
 }
 
-.off {
-  color: var(--off);
+/* El tercer signo era blanco. Ahora es amarillo: los tres signos de la
+   ecuación son el único lugar del sitio donde la paleta se muestra entera
+   de una sola vez, y el blanco no decía nada. */
+.yellow {
+  color: var(--yellow);
 }
 
 /* ------------------------------ ENCABEZADO ----------------------------- */
@@ -48,7 +51,7 @@
   font-weight: 400;
   font-size: clamp(13px, 0.95vw, 16px);
   letter-spacing: 0.18em;
-  color: rgba(249, 249, 249, 0.55);
+  color: var(--sky);
   white-space: nowrap;
 }
 

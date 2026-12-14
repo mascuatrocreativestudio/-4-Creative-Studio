@@ -78,8 +78,14 @@
 }
 
 /* ---------------------------------- CTA ------------------------------------ */
-/* Rectángulo editorial de borde fino. En hover se invierte: fondo ink, texto
-   blanco. Sin pill, sin glow, sin bounce. */
+/* Rectángulo editorial, ahora lleno de celeste. Era un borde fino en ink, y
+   sobre una pantalla blanca el único color que quedaba en toda la sección
+   era la banda roja. Relleno, el cierre muestra los dos colores de la casa
+   juntos: la banda roja arriba y el botón celeste abajo.
+
+   Celeste de fondo con texto ink da 9.4:1, bastante más que el 4.03:1 que
+   daría el mismo botón en rojo: acá el color protagonista además se lee.
+   En hover se invierte a ink, como antes. Sin pill, sin glow, sin bounce. */
 
 .cta {
   display: inline-flex;
@@ -87,7 +93,8 @@
   gap: 0.7em;
   margin-top: clamp(38px, 6.5vh, 76px);
   padding: clamp(16px, 1.5vw, 22px) clamp(26px, 2.6vw, 44px);
-  border: 1px solid rgba(27, 27, 27, 0.55);
+  background-color: var(--sky);
+  border: 1px solid var(--sky);
   border-radius: 2px;
   font-family: var(--font-mono), monospace;
   font-size: clamp(13px, 1.05vw, 17px);
@@ -162,7 +169,7 @@
 
 /* Acceso a la FAQ.
    Se distingue del bloque de contacto por tres cosas, ninguna nueva en el
-   sistema: el texto va en ink pleno y no atenuado, la flecha toma el rojo
+   sistema: el texto va en ink pleno y no atenuado, la flecha toma el verde
    de marca, y un filete finito lo separa de los links de arriba. Sigue siendo
    la misma tipografía mono a la misma escala — no es un botón, es el único
    enlace del cierre que lleva a otra página. */
@@ -186,7 +193,7 @@
 
 .faqArrow {
   font-style: normal;
-  color: var(--red);
+  color: var(--green);
   transition: transform 0.3s ease;
 }
 
@@ -258,7 +265,7 @@
   font-size: clamp(10px, 0.8vw, 13px);
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--red);
+  color: var(--green);
 }
 
 /* BrandMark dimensiona el lockup por ALTO (está pensado para el header, que le

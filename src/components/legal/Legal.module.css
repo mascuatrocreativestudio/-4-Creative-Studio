@@ -34,7 +34,7 @@
   font-size: clamp(11px, 0.85vw, 14px);
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--red);
+  color: var(--sky);
 }
 
 .title {
@@ -101,7 +101,7 @@
 
 .indiceNumero {
   flex: none;
-  color: var(--red);
+  color: var(--yellow);
 }
 
 /* ------------------------------- SECCIONES --------------------------------- */
@@ -132,7 +132,7 @@
   font-family: var(--font-mono), monospace;
   font-size: clamp(11px, 0.85vw, 14px);
   letter-spacing: 0.22em;
-  color: var(--red);
+  color: var(--yellow);
 }
 
 .heading {
@@ -189,7 +189,7 @@
   /* Alineado con la primera línea, no con el centro del bloque. */
   top: 0;
   line-height: 1.65;
-  color: var(--red);
+  color: var(--yellow);
 }
 
 /* ---------------------------------- NOTAS ---------------------------------- */
@@ -270,7 +270,7 @@
 
 .flecha {
   font-style: normal;
-  color: var(--red);
+  color: var(--yellow);
   transition: transform 0.3s ease;
 }
 

@@ -44,7 +44,11 @@
   will-change: transform;
 }
 
-/* 1 — masa roja: izquierda / centro */
+/* 1 — masa roja: izquierda / centro.
+   El rojo llega al tope de alfa y el segundo foco sube a 0.78: el campo del
+   Hero es la superficie más grande del sitio y es acá donde la marca tiene
+   que decir de qué color es. El titular blanco cae sobre el borde de esta
+   masa, no sobre su núcleo, y ahí conserva más de 5:1. */
 .red {
   left: -16%;
   top: 16%;
@@ -53,27 +57,32 @@
   transform: rotate(-11deg);
   mix-blend-mode: screen;
   background:
-    radial-gradient(closest-side at 44% 54%, rgba(232, 50, 39, 0.96), rgba(232, 50, 39, 0.52) 44%, rgba(232, 50, 39, 0) 78%),
-    radial-gradient(closest-side at 74% 26%, rgba(240, 110, 100, 0.55), rgba(232, 50, 39, 0) 72%);
+    radial-gradient(closest-side at 44% 54%, rgba(232, 50, 39, 1), rgba(232, 50, 39, 0.66) 44%, rgba(232, 50, 39, 0) 80%),
+    radial-gradient(closest-side at 74% 26%, rgba(240, 110, 100, 0.78), rgba(232, 50, 39, 0) 74%);
 }
 
-/* 2 — masa celeste: derecha / superior.
-   Las alfas son mucho más bajas que las del azul marino que había antes, y no
-   es un capricho: con mix-blend-mode screen sobre negro el color que se ve es
-   el color por su alfa. El azul viejo (#27489f) era oscuro de por sí, así que
-   aguantaba 0.98 sin tapar nada; el celeste pastel a 0.98 sería casi #afc0e6
-   pleno y el titular blanco del Hero quedaría ilegible encima. A 0.52 la masa
-   cae en la misma luminancia que tenía la azul, y el titular conserva 5.6:1. */
+/* 2 — masa celeste: derecha.
+   Con mix-blend-mode screen sobre negro la alfa no es opacidad, es
+   saturación: el color que se ve es el color multiplicado por su alfa. A
+   0.62 el celeste se leía gris pizarra y nadie lo habría reconocido como un
+   color de marca; a 0.88 se lee celeste de verdad.
+
+   Pero subir la alfa sola no alcanzaba, y ésta es la parte que importa si
+   alguien vuelve a tocar esto: el núcleo de la masa estaba a la altura del
+   nav, debajo del velo oscuro superior del Hero, que lo apagaba justo donde
+   más color había. Bajarlo (top de -28% a -8%) lo corre a media altura, en
+   la mitad derecha, donde no hay ni titular ni navegación. El velo sigue
+   protegiendo al nav y el celeste queda entero. */
 .sky {
   right: -22%;
-  top: -28%;
+  top: -8%;
   width: 94vw;
   height: 92vh;
   transform: rotate(13deg);
   mix-blend-mode: screen;
   background:
-    radial-gradient(closest-side at 52% 52%, rgba(175, 192, 230, 0.62), rgba(175, 192, 230, 0.3) 46%, rgba(175, 192, 230, 0) 80%),
-    radial-gradient(closest-side at 26% 76%, rgba(198, 212, 240, 0.36), rgba(175, 192, 230, 0) 74%);
+    radial-gradient(closest-side at 52% 52%, rgba(175, 192, 230, 0.88), rgba(175, 192, 230, 0.5) 46%, rgba(175, 192, 230, 0) 82%),
+    radial-gradient(closest-side at 26% 76%, rgba(198, 212, 240, 0.52), rgba(175, 192, 230, 0) 76%);
 }
 
 /* 3 — masa clara: zona de mezcla entre el rojo y el celeste.
@@ -89,7 +98,7 @@
   transform: rotate(-4deg);
   mix-blend-mode: screen;
   background:
-    radial-gradient(closest-side at 50% 48%, rgba(249, 249, 249, 0.36), rgba(249, 249, 249, 0.1) 48%, rgba(249, 249, 249, 0) 76%);
+    radial-gradient(closest-side at 50% 48%, rgba(249, 249, 249, 0.22), rgba(249, 249, 249, 0.07) 48%, rgba(249, 249, 249, 0) 76%);
 }
 
 /* 4 — profundidad en verde inglés, muy suave */

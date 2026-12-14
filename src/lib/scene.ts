@@ -18,7 +18,7 @@ export const FIELD_DRIFT_END = {
 /** Escala del símbolo +4 al terminar el Hero. MixSection continúa desde acá. */
 export const MARK_SCALE_END = 0.66;
 
-export type SignTone = "red" | "sky" | "off";
+export type SignTone = "red" | "sky" | "yellow";
 
 export type EquationTerm = {
   id: string;
@@ -60,7 +60,7 @@ export const EQUATION_TERMS: EquationTerm[] = [
     id: "crecimiento",
     index: "04",
     title: "Crecimiento",
-    sign: "off",
+    sign: "yellow",
     items: ["Pauta", "Mailing", "Web", "Optimización"],
   },
 ];

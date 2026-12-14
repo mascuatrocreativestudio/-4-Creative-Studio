@@ -1,8 +1,23 @@
 :root {
-  /* Paleta de marca.
-     Los códigos salen del manual nuevo: rojo como acento, celeste pastel
-     en lugar del azul, amarillo y verde inglés como complementarios,
-     blanco y negro como fondos. */
+  /* Paleta de marca, y qué trabajo hace cada color.
+     Rojo y celeste son los protagonistas: tienen que ocupar superficie, no
+     filetes, para que se lean como los colores de la casa. Amarillo y verde
+     complementan: símbolos, flechas, números, letras chicas.
+
+     --red    Lo que se puede tocar o lo que grita. La banda del cierre, el
+              filo de las láminas que se abren, el = de la ecuación, el
+              toggle de la FAQ, la masa izquierda del Hero.
+     --sky    La voz de la marca en reposo. El antetítulo de cada página
+              interior, los números de resultado, el botón del cierre, la
+              masa derecha del Hero.
+     --yellow Símbolos, flechas, números de sección y letras chicas SOBRE
+              NEGRO. Da 12.97:1 ahí, donde el rojo sólo llega a 4.03:1.
+     --green  El mismo trabajo SOBRE BLANCO, donde el celeste no se ve
+              (1.74:1) y el verde da 12.75:1. Es el espejo del amarillo.
+
+     La regla detrás de ese reparto es física, no gusto: el celeste es claro
+     y sólo funciona sobre negro; el verde es oscuro y sólo funciona sobre
+     blanco. Cada uno en la superficie que no es la suya desaparece. */
   --red: #e83227;
   --sky: #afc0e6;
   --yellow: #e9e55c;

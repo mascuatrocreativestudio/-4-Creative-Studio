@@ -28,7 +28,7 @@
   font-size: clamp(11px, 0.85vw, 14px);
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--red);
+  color: var(--sky);
 }
 
 .title {

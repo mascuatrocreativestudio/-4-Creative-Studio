@@ -31,7 +31,7 @@
   font-size: clamp(11px, 0.85vw, 14px);
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--red);
+  color: var(--sky);
 }
 
 .title {
@@ -104,7 +104,7 @@
 }
 
 .resultadosTitulo {
-  color: var(--red);
+  color: var(--sky);
 }
 
 .periodo {
@@ -151,7 +151,7 @@
   font-size: clamp(30px, 3.2vw, 52px);
   line-height: 1;
   letter-spacing: -0.04em;
-  color: var(--off);
+  color: var(--sky);
 }
 
 /* El antes. Chico y atenuado: el protagonista es el número de arriba, pero sin
@@ -162,7 +162,7 @@
   font-weight: 400;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--red);
+  color: var(--yellow);
 }
 
 /* ------------------------------- SECCIONES --------------------------------- */
@@ -187,7 +187,7 @@
   font-family: var(--font-mono), monospace;
   font-size: clamp(11px, 0.85vw, 14px);
   letter-spacing: 0.22em;
-  color: var(--red);
+  color: var(--yellow);
 }
 
 .heading {
@@ -245,7 +245,7 @@
   font-family: var(--font-mono), monospace;
   font-size: clamp(11px, 0.85vw, 14px);
   letter-spacing: 0.12em;
-  color: var(--red);
+  color: var(--yellow);
 }
 
 /* El + de la marca hace de viñeta, igual que en las páginas legales. */
@@ -256,7 +256,7 @@
   top: 0;
   font-size: clamp(16px, 1.3vw, 20px);
   line-height: 1.35;
-  color: var(--red);
+  color: var(--yellow);
 }
 
 .puntoTitulo {
@@ -376,7 +376,7 @@
 
 .flecha {
   font-style: normal;
-  color: var(--red);
+  color: var(--yellow);
   transition: transform 0.3s ease;
 }
 

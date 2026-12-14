@@ -33,7 +33,7 @@
   font-size: clamp(11px, 0.85vw, 14px);
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--red);
+  color: var(--sky);
 }
 
 .title {
@@ -87,7 +87,7 @@
   font-family: var(--font-mono), monospace;
   font-size: clamp(12px, 1vw, 16px);
   letter-spacing: 0.12em;
-  color: var(--red);
+  color: var(--yellow);
 }
 
 .serviceBody {
@@ -141,7 +141,7 @@
   font-size: clamp(11px, 0.85vw, 14px);
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--red);
+  color: var(--sky);
 }
 
 .steps {
@@ -153,12 +153,14 @@
   list-style: none;
 }
 
+/* Mismo trabajo que .index —numerar— así que mismo color. Era blanco al 40 %,
+   que daba 3.67:1 y no llegaba al mínimo; el amarillo da 12.97:1. */
 .stepIndex {
   margin: 0 0 clamp(14px, 2vh, 22px);
   font-family: var(--font-mono), monospace;
   font-size: clamp(10px, 0.8vw, 13px);
   letter-spacing: 0.16em;
-  color: rgba(249, 249, 249, 0.4);
+  color: var(--yellow);
 }
 
 .stepTitle {
