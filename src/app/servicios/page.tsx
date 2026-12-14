@@ -20,7 +20,7 @@ import styles from "./Servicios.module.css";
  *
  * Se queda en el universo oscuro a propósito. El Header es fijo y lee sus
  * colores de html[data-surface], que en la home cambia MEZCLA al llegar a la
- * superficie clara. Acá no hay scroll que lo dispare: sobre fondo cream el nav
+ * superficie clara. Acá no hay scroll que lo dispare: sobre fondo blanco el nav
  * quedaría blanco sobre blanco. Manteniendo el fondo ink el Header funciona sin
  * ningún interruptor, sin parpadeo al cargar y sin estado que pueda quedar
  * pegado al volver a la home.

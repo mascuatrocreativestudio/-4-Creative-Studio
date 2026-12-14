@@ -19,13 +19,13 @@ function Composition() {
   return (
     <div className={styles.scaler} data-field-scale>
       <div className={styles.layer} data-parallax data-depth="1">
-        <div className={`${styles.mass} ${styles.orange}`} data-blob="orange" />
+        <div className={`${styles.mass} ${styles.red}`} data-blob="red" />
       </div>
       <div className={styles.layer} data-parallax data-depth="0.72">
-        <div className={`${styles.mass} ${styles.blue}`} data-blob="blue" />
+        <div className={`${styles.mass} ${styles.sky}`} data-blob="sky" />
       </div>
       <div className={styles.layer} data-parallax data-depth="0.9">
-        <div className={`${styles.mass} ${styles.cream}`} data-blob="cream" />
+        <div className={`${styles.mass} ${styles.pale}`} data-blob="pale" />
       </div>
       <div className={styles.layer} data-parallax data-depth="0.35">
         <div className={`${styles.mass} ${styles.deep}`} data-blob="deep" />

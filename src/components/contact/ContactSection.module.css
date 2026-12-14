@@ -62,7 +62,7 @@
   line-height: 2.1;
 }
 
-/* Resaltado editorial, no botón: sin borde, sin radio, sin sombra. El naranja
+/* Resaltado editorial, no botón: sin borde, sin radio, sin sombra. El rojo
    es el token de marca, el mismo que usan el Hero y el favicon.
 
    Va inline y no inline-block para que se comporte como un subrayador: si en
@@ -71,7 +71,7 @@
 .highlight {
   display: inline;
   padding: 0.34em 0.6em;
-  background-color: var(--orange);
+  background-color: var(--red);
   color: var(--ink);
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
@@ -79,7 +79,7 @@
 
 /* ---------------------------------- CTA ------------------------------------ */
 /* Rectángulo editorial de borde fino. En hover se invierte: fondo ink, texto
-   cream. Sin pill, sin glow, sin bounce. */
+   blanco. Sin pill, sin glow, sin bounce. */
 
 .cta {
   display: inline-flex;
@@ -87,7 +87,7 @@
   gap: 0.7em;
   margin-top: clamp(38px, 6.5vh, 76px);
   padding: clamp(16px, 1.5vw, 22px) clamp(26px, 2.6vw, 44px);
-  border: 1px solid rgba(9, 11, 16, 0.55);
+  border: 1px solid rgba(27, 27, 27, 0.55);
   border-radius: 2px;
   font-family: var(--font-mono), monospace;
   font-size: clamp(13px, 1.05vw, 17px);
@@ -144,25 +144,25 @@
   display: inline-block;
   max-width: 100%;
   padding-bottom: 3px;
-  border-bottom: 1px solid rgba(9, 11, 16, 0.25);
+  border-bottom: 1px solid rgba(27, 27, 27, 0.25);
   font-family: var(--font-mono), monospace;
   font-size: clamp(11px, 0.85vw, 14px);
   letter-spacing: 0.16em;
   text-transform: uppercase;
   /* El mail es largo: que parta por caracteres antes que desbordar. */
   overflow-wrap: anywhere;
-  color: rgba(9, 11, 16, 0.62);
+  color: rgba(27, 27, 27, 0.62);
   transition: color 0.3s ease, border-color 0.3s ease;
 }
 
 .link:hover {
   color: var(--ink);
-  border-bottom-color: rgba(9, 11, 16, 0.6);
+  border-bottom-color: rgba(27, 27, 27, 0.6);
 }
 
 /* Acceso a la FAQ.
    Se distingue del bloque de contacto por tres cosas, ninguna nueva en el
-   sistema: el texto va en ink pleno y no atenuado, la flecha toma el naranja
+   sistema: el texto va en ink pleno y no atenuado, la flecha toma el rojo
    de marca, y un filete finito lo separa de los links de arriba. Sigue siendo
    la misma tipografía mono a la misma escala — no es un botón, es el único
    enlace del cierre que lleva a otra página. */
@@ -175,7 +175,7 @@
      más acá empuja la sección fuera de la pantalla. */
   margin-top: clamp(18px, 2.4vh, 28px);
   padding-top: clamp(15px, 2vh, 22px);
-  border-top: 1px solid rgba(9, 11, 16, 0.18);
+  border-top: 1px solid rgba(27, 27, 27, 0.18);
   font-family: var(--font-mono), monospace;
   font-size: clamp(11px, 0.85vw, 14px);
   letter-spacing: 0.16em;
@@ -186,7 +186,7 @@
 
 .faqArrow {
   font-style: normal;
-  color: var(--orange);
+  color: var(--red);
   transition: transform 0.3s ease;
 }
 
@@ -258,7 +258,7 @@
   font-size: clamp(10px, 0.8vw, 13px);
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--orange);
+  color: var(--red);
 }
 
 /* BrandMark dimensiona el lockup por ALTO (está pensado para el header, que le

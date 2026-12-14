@@ -1,7 +1,7 @@
 /* ---------------------------------------------------------------------------
    PREGUNTAS FRECUENTES
 
-   Misma familia que /servicios: ink, cream, naranja, sin coreografía. La única
+   Misma familia que /servicios: ink, blanco, rojo, sin coreografía. La única
    interacción es el <details> nativo, así que no hay una línea de JavaScript.
    --------------------------------------------------------------------------- */
 
@@ -28,7 +28,7 @@
   font-size: clamp(11px, 0.85vw, 14px);
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--orange);
+  color: var(--red);
 }
 
 .title {
@@ -38,7 +38,7 @@
   line-height: 0.94;
   letter-spacing: -0.048em;
   text-transform: uppercase;
-  color: var(--cream);
+  color: var(--off);
 }
 
 .title span {
@@ -53,11 +53,11 @@
 }
 
 .item {
-  border-top: 1px solid rgba(247, 246, 242, 0.16);
+  border-top: 1px solid rgba(249, 249, 249, 0.16);
 }
 
 .item:last-child {
-  border-bottom: 1px solid rgba(247, 246, 242, 0.16);
+  border-bottom: 1px solid rgba(249, 249, 249, 0.16);
 }
 
 .question {
@@ -81,7 +81,7 @@
   font-size: clamp(17px, 1.8vw, 28px);
   line-height: 1.25;
   letter-spacing: -0.022em;
-  color: var(--cream);
+  color: var(--off);
   transition: color 0.3s ease;
 }
 
@@ -101,7 +101,7 @@
   font-style: normal;
   font-size: clamp(20px, 2vw, 30px);
   line-height: 1;
-  color: var(--orange);
+  color: var(--red);
   transition: transform 0.3s ease;
 }
 
@@ -122,7 +122,7 @@
   margin: 0;
   font-size: clamp(15px, 1.15vw, 19px);
   line-height: 1.6;
-  color: rgba(247, 246, 242, 0.68);
+  color: rgba(249, 249, 249, 0.68);
 }
 
 .answer p + p {
@@ -144,7 +144,7 @@
   line-height: 0.96;
   letter-spacing: -0.046em;
   text-transform: uppercase;
-  color: var(--cream);
+  color: var(--off);
 }
 
 .ctaButton {
@@ -153,7 +153,7 @@
   gap: 0.7em;
   margin-top: clamp(30px, 4.5vh, 52px);
   padding: clamp(16px, 1.5vw, 22px) clamp(26px, 2.6vw, 44px);
-  border: 1px solid rgba(247, 246, 242, 0.5);
+  border: 1px solid rgba(249, 249, 249, 0.5);
   border-radius: 2px;
   font-family: var(--font-mono), monospace;
   font-size: clamp(13px, 1.05vw, 17px);
@@ -204,19 +204,19 @@
   display: inline-block;
   max-width: 100%;
   padding-bottom: 3px;
-  border-bottom: 1px solid rgba(247, 246, 242, 0.25);
+  border-bottom: 1px solid rgba(249, 249, 249, 0.25);
   font-family: var(--font-mono), monospace;
   font-size: clamp(11px, 0.85vw, 14px);
   letter-spacing: 0.16em;
   text-transform: uppercase;
   overflow-wrap: anywhere;
-  color: rgba(247, 246, 242, 0.62);
+  color: rgba(249, 249, 249, 0.62);
   transition: color 0.3s ease, border-color 0.3s ease;
 }
 
 .link:hover {
   color: var(--off);
-  border-bottom-color: rgba(247, 246, 242, 0.6);
+  border-bottom-color: rgba(249, 249, 249, 0.6);
 }
 
 .mark {

@@ -131,7 +131,7 @@
   /* la lámina como objeto físico: sombra para que se despeguen entre sí
      cuando se superponen, y un filo mínimo contra el fondo oscuro */
   box-shadow:
-    0 0 0 1px rgba(247, 246, 242, 0.07),
+    0 0 0 1px rgba(249, 249, 249, 0.07),
     0 30px 70px -26px rgba(0, 0, 0, 0.85);
   will-change: transform;
 }
@@ -151,7 +151,7 @@
    el feedback son sombra y brillo, que no toca nadie más.
 
    El filo de la lámina ya existe en .pieceMedia (1px a 7% de opacidad): en
-   hover ese mismo filo se vuelve naranja. No aparece un borde nuevo, cambia de
+   hover ese mismo filo se vuelve rojo. No aparece un borde nuevo, cambia de
    color el que estaba. */
 .pieceLink {
   cursor: pointer;
@@ -160,13 +160,13 @@
   -webkit-tap-highlight-color: transparent;
 }
 
-/* El filo naranja es permanente, no de hover. Las otras seis láminas llevan un
+/* El filo rojo es permanente, no de hover. Las otras seis láminas llevan un
    filo blanco al 7%: con este, las dos que se abren se distinguen del resto de
    un vistazo, antes de leer una sola palabra. Sigue siendo 1px — no aparece un
    borde nuevo, cambia de color el que ya estaba. */
 .pieceLink .pieceMedia {
   box-shadow:
-    0 0 0 1px rgba(255, 117, 36, 0.5),
+    0 0 0 1px rgba(232, 50, 39, 0.5),
     0 30px 70px -26px rgba(0, 0, 0, 0.85);
   transition:
     box-shadow 0.35s ease,
@@ -176,7 +176,7 @@
 @media (hover: hover) {
   .pieceLink:hover .pieceMedia {
     box-shadow:
-      0 0 0 1px var(--orange),
+      0 0 0 1px var(--red),
       0 36px 90px -26px rgba(0, 0, 0, 0.9);
     filter: brightness(1.05);
   }
@@ -205,10 +205,10 @@
   font-weight: 500;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: rgba(247, 246, 242, 0.92);
+  color: rgba(249, 249, 249, 0.92);
   /* En la cascada de mobile un label puede caer sobre la lámina de abajo.
      Una sombra y no una caja: mantiene la legibilidad sin ensuciar el collage. */
-  text-shadow: 0 1px 8px rgba(9, 11, 16, 0.95);
+  text-shadow: 0 1px 8px rgba(27, 27, 27, 0.95);
   will-change: transform, opacity;
 }
 
@@ -218,9 +218,9 @@
    teléfono no existe. Acá no se descubre nada, se lee.
 
    Mismo recurso que el acceso a la FAQ en el cierre: texto en color pleno y
-   sólo la flecha en naranja. El sitio ya lo enseñó una vez antes de llegar
+   sólo la flecha en rojo. El sitio ya lo enseñó una vez antes de llegar
    acá, y acá además es obligatorio: los labels se dibujan SOBRE su lámina
-   —por eso llevan sombra— y una línea naranja sobre el amarillo de una de las
+   —por eso llevan sombra— y una línea roja sobre el amarillo de una de las
    dos láminas no se leía. El blanco con sombra se lee sobre cualquier cosa;
    la flecha sola alcanza para avisar que hay a dónde ir. */
 
@@ -240,7 +240,7 @@
 
 .labelFlecha {
   font-style: normal;
-  color: var(--orange);
+  color: var(--red);
 }
 
 /* ---------------------------------- PAYOFF --------------------------------- */

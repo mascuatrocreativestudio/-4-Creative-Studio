@@ -94,9 +94,9 @@ export default function FocusSection() {
 
         gsap.set("[data-field='focused']", { opacity: 1 });
         gsap.set("[data-field-scale]", { scale: 1 });
-        gsap.set("[data-blob='orange']", FIELD_DRIFT_TF_END.orange);
-        gsap.set("[data-blob='blue']", FIELD_DRIFT_TF_END.blue);
-        gsap.set("[data-blob='cream']", FIELD_DRIFT_TF_END.cream);
+        gsap.set("[data-blob='red']", FIELD_DRIFT_TF_END.red);
+        gsap.set("[data-blob='sky']", FIELD_DRIFT_TF_END.sky);
+        gsap.set("[data-blob='pale']", FIELD_DRIFT_TF_END.pale);
         gsap.set("[data-blob='deep']", FIELD_DRIFT_TF_END.deep);
         gsap.set("[data-focus-scrim]", { opacity: 1 });
         gsap.set("[data-focus-mark]", { xPercent: markEnd.xPercent, yPercent: markEnd.yPercent });
@@ -175,7 +175,7 @@ export default function FocusSection() {
         });
 
         /* El fondo sigue derivando hasta que la luz lo tapa. */
-        tl.to("[data-blob='orange']", { yPercent: 5, duration: 70 }, 0)
+        tl.to("[data-blob='red']", { yPercent: 5, duration: 70 }, 0)
           .to("[data-blob='deep']", { yPercent: 0, duration: 70 }, 0);
 
         /* ============== 0–19 · LA FRASE SE CONVIERTE EN UNA LÍNEA ============ */
@@ -195,8 +195,8 @@ export default function FocusSection() {
         tl.to(sweep, { top: 0, duration: 12, ease: "power2.out", onUpdate: applySweep }, 26);
 
         /* La línea vira de off-white a ink: mantiene contraste durante todo el
-           cambio de universo, y termina siendo una regla ink sobre cream. */
-        tl.to("[data-focus-line]", { backgroundColor: "#090b10", duration: 10 }, 28);
+           cambio de universo, y termina siendo una regla ink sobre blanco. */
+        tl.to("[data-focus-line]", { backgroundColor: "#1b1b1b", duration: 10 }, 28);
 
         /* El +4 no cambia de SVG: pasa de blanco a ink con brightness, que en un
            logo monocromo blanco es exacto y no invierte tonos. */

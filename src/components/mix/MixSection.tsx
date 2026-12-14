@@ -32,7 +32,7 @@ gsap.registerPlugin(ScrollTrigger);
              frame con las dos en cero)
    24 – 32   MEZCLA        statement, con respiración
    32 – 44   ESTRATEGIA    protagonismo exclusivo
-   44 – 49   +             puente naranja (entra SOLO)
+   44 – 49   +             puente rojo (entra SOLO)
    49 – 61   IDENTIDAD
    61 – 66   +             puente azul
    66 – 78   CONTENIDO
@@ -99,9 +99,9 @@ export default function MixSection() {
         /* ---------- COSTURA: arrancamos en el último frame de CONEXIÓN ---------- */
         gsap.set("[data-field='focused']", { opacity: 1 });
         gsap.set("[data-field-scale]", { scale: 1 });
-        gsap.set("[data-blob='orange']", FIELD_DRIFT_END.orange);
-        gsap.set("[data-blob='blue']", FIELD_DRIFT_END.blue);
-        gsap.set("[data-blob='cream']", FIELD_DRIFT_END.cream);
+        gsap.set("[data-blob='red']", FIELD_DRIFT_END.red);
+        gsap.set("[data-blob='sky']", FIELD_DRIFT_END.sky);
+        gsap.set("[data-blob='pale']", FIELD_DRIFT_END.pale);
         gsap.set("[data-blob='deep']", FIELD_DRIFT_END.deep);
         gsap.set("[data-node]", { opacity: 1, filter: "blur(0px)", x: 0, y: 0 });
         gsap.set("[data-line]", { strokeDashoffset: 0 });
@@ -181,8 +181,8 @@ export default function MixSection() {
 
         /* ================== 0–20 · TRANSICIÓN DESDE CONEXIÓN ================== */
         /* El fondo NO cambia. Sigue derivando lento, mismo universo. */
-        tl.to("[data-blob='orange']", { ...FIELD_DRIFT_MIX_END.orange, duration: 100 }, 0)
-          .to("[data-blob='blue']", { ...FIELD_DRIFT_MIX_END.blue, duration: 100 }, 0)
+        tl.to("[data-blob='red']", { ...FIELD_DRIFT_MIX_END.red, duration: 100 }, 0)
+          .to("[data-blob='sky']", { ...FIELD_DRIFT_MIX_END.sky, duration: 100 }, 0)
           .to("[data-blob='deep']", { ...FIELD_DRIFT_MIX_END.deep, duration: 100 }, 0);
 
         /* 1 · las líneas pierden opacity — más lento que antes: CONEXIÓN tiene

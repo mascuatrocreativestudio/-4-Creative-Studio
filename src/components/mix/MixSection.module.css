@@ -1,6 +1,6 @@
 /* ---------------------------------------------------------------------------
    ESCENA 03 — CONEXIÓN → MEZCLA
-   Ecuación tipográfica sobre el MISMO universo del Hero. Sin cream, sin cards,
+   Ecuación tipográfica sobre el MISMO universo del Hero. Sin superficie clara, sin cards,
    sin superficies opacas. Lo único gráfico son los signos +.
 
    COSTURA Y CIERRE
@@ -68,8 +68,8 @@
   z-index: 2;
   pointer-events: none;
   background:
-    linear-gradient(to top, rgba(9, 11, 16, 0.62), rgba(9, 11, 16, 0) 46%),
-    linear-gradient(to bottom, rgba(9, 11, 16, 0.34), rgba(9, 11, 16, 0) 28%);
+    linear-gradient(to top, rgba(27, 27, 27, 0.62), rgba(27, 27, 27, 0) 46%),
+    linear-gradient(to bottom, rgba(27, 27, 27, 0.34), rgba(27, 27, 27, 0) 28%);
 }
 
 .focusScrim {
@@ -77,7 +77,7 @@
   inset: 0;
   z-index: 3;
   pointer-events: none;
-  background: radial-gradient(120% 90% at 50% 50%, rgba(9, 11, 16, 0.28) 0%, rgba(9, 11, 16, 0.72) 100%);
+  background: radial-gradient(120% 90% at 50% 50%, rgba(27, 27, 27, 0.28) 0%, rgba(27, 27, 27, 0.72) 100%);
 }
 
 /* Capa de legibilidad: un gradiente integrado al fondo, no una caja.
@@ -90,10 +90,10 @@
   pointer-events: none;
   background: linear-gradient(
     96deg,
-    rgba(9, 11, 16, 0.7) 0%,
-    rgba(9, 11, 16, 0.46) 38%,
-    rgba(9, 11, 16, 0.14) 70%,
-    rgba(9, 11, 16, 0) 100%
+    rgba(27, 27, 27, 0.7) 0%,
+    rgba(27, 27, 27, 0.46) 38%,
+    rgba(27, 27, 27, 0.14) 70%,
+    rgba(27, 27, 27, 0) 100%
   );
 }
 
@@ -138,7 +138,7 @@
   font-size: clamp(11px, 0.92vw, 14px);
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: rgba(245, 238, 228, 0.75);
+  color: rgba(249, 249, 249, 0.75);
   margin-bottom: clamp(14px, 2vh, 22px);
 }
 
@@ -208,7 +208,7 @@
   font-size: clamp(16px, 1.05vw, 19px);
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: rgba(247, 246, 242, 0.82);
+  color: rgba(249, 249, 249, 0.82);
   transform: translate3d(0, 12px, 0);
 }
 
@@ -245,7 +245,7 @@
   width: min(420px, 34vw);
   height: 1px;
   margin-bottom: clamp(14px, 2vh, 26px);
-  background-color: rgba(247, 246, 242, 0.38);
+  background-color: rgba(249, 249, 249, 0.38);
   transform: scaleX(0);
   transform-origin: 0 50%;
   will-change: transform;
@@ -264,7 +264,7 @@
      y muy por encima del microcopy (clamp(16px,1.05vw,19px)) */
   font-size: clamp(24px, 2.6vw, 44px);
   line-height: 1;
-  color: var(--orange);
+  color: var(--red);
   opacity: 0;
   transform: translate3d(0, 10px, 0);
   will-change: transform, opacity;
@@ -291,16 +291,16 @@
 
   .scrim {
     background:
-      linear-gradient(to top, rgba(9, 11, 16, 0.72), rgba(9, 11, 16, 0) 52%),
-      linear-gradient(to bottom, rgba(9, 11, 16, 0.42), rgba(9, 11, 16, 0) 24%);
+      linear-gradient(to top, rgba(27, 27, 27, 0.72), rgba(27, 27, 27, 0) 52%),
+      linear-gradient(to bottom, rgba(27, 27, 27, 0.42), rgba(27, 27, 27, 0) 24%);
   }
 
   .textScrim {
     background: linear-gradient(
       180deg,
-      rgba(9, 11, 16, 0.3) 0%,
-      rgba(9, 11, 16, 0.58) 40%,
-      rgba(9, 11, 16, 0.66) 100%
+      rgba(27, 27, 27, 0.3) 0%,
+      rgba(27, 27, 27, 0.58) 40%,
+      rgba(27, 27, 27, 0.66) 100%
     );
   }
 

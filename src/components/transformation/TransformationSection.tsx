@@ -277,9 +277,9 @@ export default function TransformationSection() {
 
         gsap.set("[data-field='focused']", { opacity: 1 });
         gsap.set("[data-field-scale]", { scale: 1 });
-        gsap.set("[data-blob='orange']", FIELD_DRIFT_MIX_END.orange);
-        gsap.set("[data-blob='blue']", FIELD_DRIFT_MIX_END.blue);
-        gsap.set("[data-blob='cream']", FIELD_DRIFT_MIX_END.cream);
+        gsap.set("[data-blob='red']", FIELD_DRIFT_MIX_END.red);
+        gsap.set("[data-blob='sky']", FIELD_DRIFT_MIX_END.sky);
+        gsap.set("[data-blob='pale']", FIELD_DRIFT_MIX_END.pale);
         gsap.set("[data-blob='deep']", FIELD_DRIFT_MIX_END.deep);
         gsap.set("[data-tf-scrim]", { opacity: 1 });
         gsap.set("[data-tf-mark]", { xPercent: markEnd.xPercent, yPercent: markEnd.yPercent });
@@ -401,8 +401,8 @@ export default function TransformationSection() {
         });
 
         /* El fondo sigue derivando: mismo universo, nunca se congela. */
-        tl.to("[data-blob='orange']", { ...FIELD_DRIFT_TF_END.orange, duration: 100 }, 0)
-          .to("[data-blob='blue']", { ...FIELD_DRIFT_TF_END.blue, duration: 100 }, 0)
+        tl.to("[data-blob='red']", { ...FIELD_DRIFT_TF_END.red, duration: 100 }, 0)
+          .to("[data-blob='sky']", { ...FIELD_DRIFT_TF_END.sky, duration: 100 }, 0)
           .to("[data-blob='deep']", { ...FIELD_DRIFT_TF_END.deep, duration: 100 }, 0);
 
         /* ===================== 0–12 · RELEVO DESDE MEZCLA ==================== */

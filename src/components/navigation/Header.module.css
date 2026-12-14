@@ -16,7 +16,7 @@
   display: inline-flex;
   align-items: center;
   height: 14px;
-  /* el lockup es blanco puro: sobre la superficie cream se invierte a ink */
+  /* el lockup es blanco puro: sobre la superficie blanca se invierte a ink */
   filter: invert(var(--nav-invert));
   transition: filter 0.45s ease;
 }
@@ -122,8 +122,8 @@
     overflow-y: auto;
     overscroll-behavior: contain;
     background-color: var(--ink);
-    background-image: radial-gradient(90% 60% at 20% 100%, rgba(255, 117, 36, 0.28), rgba(9, 11, 16, 0) 70%),
-      radial-gradient(80% 50% at 100% 0%, rgba(39, 72, 159, 0.32), rgba(9, 11, 16, 0) 70%);
+    background-image: radial-gradient(90% 60% at 20% 100%, rgba(232, 50, 39, 0.28), rgba(27, 27, 27, 0) 70%),
+      radial-gradient(80% 50% at 100% 0%, rgba(175, 192, 230, 0.32), rgba(27, 27, 27, 0) 70%);
   }
 
   .panel[hidden] {
@@ -140,13 +140,13 @@
   }
 
   .panelLink {
-    color: rgba(247, 246, 242, 0.8);
+    color: rgba(249, 249, 249, 0.8);
   }
 
   .panelCta {
     align-self: flex-start;
     padding: 11px 18px 10px;
-    border: 1px solid rgba(247, 246, 242, 0.34);
+    border: 1px solid rgba(249, 249, 249, 0.34);
     border-radius: 2px;
     color: var(--off);
   }

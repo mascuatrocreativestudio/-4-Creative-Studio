@@ -121,9 +121,9 @@ export default function Hero() {
 
         /* Deriva de las masas. Alcanza a las DOS copias del campo con el mismo
            tween: coherencia estructural, imposible desincronizar. */
-        tl.to("[data-blob='orange']", { ...FIELD_DRIFT_END.orange, duration: 68 }, 0)
-          .to("[data-blob='blue']", { ...FIELD_DRIFT_END.blue, duration: 68 }, 0)
-          .to("[data-blob='cream']", { ...FIELD_DRIFT_END.cream, duration: 68 }, 0)
+        tl.to("[data-blob='red']", { ...FIELD_DRIFT_END.red, duration: 68 }, 0)
+          .to("[data-blob='sky']", { ...FIELD_DRIFT_END.sky, duration: 68 }, 0)
+          .to("[data-blob='pale']", { ...FIELD_DRIFT_END.pale, duration: 68 }, 0)
           .to("[data-blob='deep']", { ...FIELD_DRIFT_END.deep, duration: 68 }, 0)
           .to("[data-field-scale]", { scale: 1, duration: 56 }, 0);
 

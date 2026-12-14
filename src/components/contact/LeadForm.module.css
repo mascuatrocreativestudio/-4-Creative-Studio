@@ -32,14 +32,17 @@
   font-size: clamp(10px, 0.8vw, 12px);
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: rgba(9, 11, 16, 0.55);
+  /* 0.64 y no 0.55: el negro nuevo (#1b1b1b) es más claro que el anterior
+     (#090b10), así que la misma alfa rinde menos contraste sobre el blanco.
+     A 0.55 estas etiquetas quedaban en 3.8:1; a 0.64 llegan a 4.8:1. */
+  color: rgba(27, 27, 27, 0.64);
 }
 
 .input {
   width: 100%;
   padding: 6px 0 9px;
   border: 0;
-  border-bottom: 1px solid rgba(9, 11, 16, 0.28);
+  border-bottom: 1px solid rgba(27, 27, 27, 0.28);
   border-radius: 0;
   background-color: transparent;
   font-family: inherit;
@@ -52,18 +55,18 @@
 }
 
 .input:hover {
-  border-bottom-color: rgba(9, 11, 16, 0.5);
+  border-bottom-color: rgba(27, 27, 27, 0.5);
 }
 
 .input:focus {
   outline: none;
-  border-bottom-color: var(--orange);
+  border-bottom-color: var(--red);
 }
 
-/* El foco visible no se pierde: el borde naranja lo marca, y para teclado
+/* El foco visible no se pierde: el borde rojo lo marca, y para teclado
    además queda el outline del sistema definido en globals.css. */
 .input:focus-visible {
-  border-bottom-color: var(--orange);
+  border-bottom-color: var(--red);
 }
 
 /* Fuera de pantalla, no display:none: así los bots la ven en el HTML. */
@@ -140,7 +143,9 @@
   line-height: 1.5;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: rgba(9, 11, 16, 0.45);
+  /* Misma corrección que .label. Esta línea es la promesa de qué hacemos con
+     el dato: tiene que poder leerse, aunque vaya discreta. */
+  color: rgba(27, 27, 27, 0.62);
 }
 
 .error,
@@ -152,7 +157,7 @@
   line-height: 1.7;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: rgba(9, 11, 16, 0.62);
+  color: rgba(27, 27, 27, 0.62);
 }
 
 .exito {
@@ -162,7 +167,7 @@
 
 .errorLink {
   color: var(--ink);
-  border-bottom: 1px solid rgba(9, 11, 16, 0.4);
+  border-bottom: 1px solid rgba(27, 27, 27, 0.4);
 }
 
 @media (max-width: 860px) {

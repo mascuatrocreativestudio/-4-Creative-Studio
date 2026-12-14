@@ -75,7 +75,7 @@ function Cuerpo({ bloque, slug }: { bloque: Bloque; slug: string }) {
   }
 
   /* Las leyendas que la Ley 25.326 obliga a reproducir textualmente. Se
-     destacan con un filete naranja para que se lean como cita de la norma y no
+     destacan con un filete rojo para que se lean como cita de la norma y no
      como redacción del Estudio. */
   if (bloque.tipo === "nota") {
     return <p className={styles.nota}>{bloque.texto}</p>;

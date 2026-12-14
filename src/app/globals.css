@@ -1,18 +1,21 @@
 :root {
-  /* Paleta */
-  --orange: #ff7524;
-  --blue: #27489f;
-  --deep: #102b68;
-  --cream: #f5eee4;
-  --off: #f7f6f2;
-  --ink: #090b10;
+  /* Paleta de marca.
+     Los códigos salen del manual nuevo: rojo como acento, celeste pastel
+     en lugar del azul, amarillo y verde inglés como complementarios,
+     blanco y negro como fondos. */
+  --red: #e83227;
+  --sky: #afc0e6;
+  --yellow: #e9e55c;
+  --green: #013537;
+  --off: #f9f9f9;
+  --ink: #1b1b1b;
 
-  /* Navegación: vira a ink cuando la superficie cream toma la pantalla.
+  /* Navegación: vira a ink cuando la superficie blanca toma la pantalla.
      La escena MEZCLA cambia html[data-surface] y el Header lee estas vars. */
-  --nav-fg: #f7f6f2;
-  --nav-fg-dim: rgba(247, 246, 242, 0.72);
-  --nav-line: rgba(247, 246, 242, 0.34);
-  --nav-contrast: #090b10;
+  --nav-fg: #f9f9f9;
+  --nav-fg-dim: rgba(249, 249, 249, 0.72);
+  --nav-line: rgba(249, 249, 249, 0.34);
+  --nav-contrast: #1b1b1b;
   --nav-invert: 0;
 
   /* Ritmo */
@@ -22,10 +25,10 @@
 }
 
 html[data-surface="light"] {
-  --nav-fg: #090b10;
-  --nav-fg-dim: rgba(9, 11, 16, 0.66);
-  --nav-line: rgba(9, 11, 16, 0.3);
-  --nav-contrast: #f7f6f2;
+  --nav-fg: #1b1b1b;
+  --nav-fg-dim: rgba(27, 27, 27, 0.66);
+  --nav-line: rgba(27, 27, 27, 0.3);
+  --nav-contrast: #f9f9f9;
   --nav-invert: 1;
 }
 
@@ -77,7 +80,7 @@ button {
 }
 
 ::selection {
-  background: var(--orange);
+  background: var(--red);
   color: var(--ink);
 }
 

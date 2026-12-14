@@ -1,8 +1,8 @@
 /* ---------------------------------------------------------------------------
    PÁGINAS LEGALES — Términos, Privacidad, Cookies.
 
-   Misma familia que /servicios y /preguntas-frecuentes: fondo ink, cream para
-   los titulares, naranja sólo como acento. Sin coreografía y sin una línea de
+   Misma familia que /servicios y /preguntas-frecuentes: fondo ink, blanco para
+   los titulares, rojo sólo como acento. Sin coreografía y sin una línea de
    JavaScript: son documentos para leer.
 
    La diferencia con las otras interiores es el ancho de lectura. Acá hay
@@ -34,7 +34,7 @@
   font-size: clamp(11px, 0.85vw, 14px);
   letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--orange);
+  color: var(--red);
 }
 
 .title {
@@ -46,7 +46,7 @@
   line-height: 0.94;
   letter-spacing: -0.048em;
   text-transform: uppercase;
-  color: var(--cream);
+  color: var(--off);
 }
 
 .title span {
@@ -58,7 +58,7 @@
   margin: clamp(26px, 4vh, 44px) 0 0;
   font-size: clamp(16px, 1.35vw, 22px);
   line-height: 1.5;
-  color: rgba(247, 246, 242, 0.76);
+  color: rgba(249, 249, 249, 0.76);
 }
 
 /* --------------------------------- ÍNDICE ---------------------------------- */
@@ -69,7 +69,7 @@
   max-width: 1240px;
   margin-inline: auto;
   padding-top: clamp(30px, 5vh, 56px);
-  border-top: 1px solid rgba(247, 246, 242, 0.16);
+  border-top: 1px solid rgba(249, 249, 249, 0.16);
 }
 
 .indiceLista {
@@ -91,7 +91,7 @@
   line-height: 1.5;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: rgba(247, 246, 242, 0.62);
+  color: rgba(249, 249, 249, 0.62);
   transition: color 0.3s ease;
 }
 
@@ -101,7 +101,7 @@
 
 .indiceNumero {
   flex: none;
-  color: var(--orange);
+  color: var(--red);
 }
 
 /* ------------------------------- SECCIONES --------------------------------- */
@@ -113,7 +113,7 @@
 
 .seccion {
   padding: clamp(34px, 5vh, 56px) 0;
-  border-top: 1px solid rgba(247, 246, 242, 0.16);
+  border-top: 1px solid rgba(249, 249, 249, 0.16);
   /* Que el ancla no quede debajo del Header al saltar desde el índice. */
   scroll-margin-top: clamp(84px, 13vh, 124px);
 }
@@ -132,7 +132,7 @@
   font-family: var(--font-mono), monospace;
   font-size: clamp(11px, 0.85vw, 14px);
   letter-spacing: 0.22em;
-  color: var(--orange);
+  color: var(--red);
 }
 
 .heading {
@@ -141,7 +141,7 @@
   font-size: clamp(19px, 2vw, 32px);
   line-height: 1.2;
   letter-spacing: -0.024em;
-  color: var(--cream);
+  color: var(--off);
 }
 
 .parrafo {
@@ -149,7 +149,7 @@
   margin: 0;
   font-size: clamp(15px, 1.15vw, 19px);
   line-height: 1.65;
-  color: rgba(247, 246, 242, 0.72);
+  color: rgba(249, 249, 249, 0.72);
 }
 
 .parrafo + .parrafo,
@@ -173,7 +173,7 @@
   padding-left: 1.7em;
   font-size: clamp(15px, 1.15vw, 19px);
   line-height: 1.65;
-  color: rgba(247, 246, 242, 0.72);
+  color: rgba(249, 249, 249, 0.72);
 }
 
 .lista li + li {
@@ -189,40 +189,40 @@
   /* Alineado con la primera línea, no con el centro del bloque. */
   top: 0;
   line-height: 1.65;
-  color: var(--orange);
+  color: var(--red);
 }
 
 /* ---------------------------------- NOTAS ---------------------------------- */
 /* Las leyendas que la Ley 25.326 manda reproducir palabra por palabra. El
-   filete naranja las marca como cita de la norma: no son nuestra redacción y
+   filete rojo las marca como cita de la norma: no son nuestra redacción y
    no se pueden retocar. */
 
 .nota {
   max-width: 68ch;
   margin: 0;
   padding-left: clamp(16px, 1.6vw, 24px);
-  border-left: 2px solid var(--orange);
+  border-left: 2px solid var(--red);
   font-family: var(--font-mono), monospace;
   font-size: clamp(12px, 0.95vw, 15px);
   line-height: 1.7;
-  color: rgba(247, 246, 242, 0.62);
+  color: rgba(249, 249, 249, 0.62);
 }
 
 /* --------------------------------- ENLACES --------------------------------- */
-/* Dentro del cuerpo: subrayado fino, sin color propio. Un enlace naranja cada
+/* Dentro del cuerpo: subrayado fino, sin color propio. Un enlace rojo cada
    tres líneas convertiría el documento en un árbol de navidad. */
 
 .enlace {
   padding-bottom: 1px;
-  border-bottom: 1px solid rgba(247, 246, 242, 0.4);
+  border-bottom: 1px solid rgba(249, 249, 249, 0.4);
   color: var(--off);
   overflow-wrap: anywhere;
   transition: border-color 0.3s ease, color 0.3s ease;
 }
 
 .enlace:hover {
-  border-bottom-color: var(--orange);
-  color: var(--cream);
+  border-bottom-color: var(--red);
+  color: var(--off);
 }
 
 /* ----------------------------------- PIE ----------------------------------- */
@@ -231,7 +231,7 @@
   max-width: 1240px;
   margin-inline: auto;
   padding-top: clamp(40px, 6vh, 72px);
-  border-top: 1px solid rgba(247, 246, 242, 0.16);
+  border-top: 1px solid rgba(249, 249, 249, 0.16);
 }
 
 .fecha {
@@ -240,7 +240,7 @@
   font-size: clamp(11px, 0.85vw, 14px);
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: rgba(247, 246, 242, 0.5);
+  color: rgba(249, 249, 249, 0.5);
 }
 
 .otros {
@@ -255,7 +255,7 @@
   align-items: center;
   gap: 0.7em;
   padding-bottom: 3px;
-  border-bottom: 1px solid rgba(247, 246, 242, 0.25);
+  border-bottom: 1px solid rgba(249, 249, 249, 0.25);
   font-family: var(--font-mono), monospace;
   font-size: clamp(11px, 0.85vw, 14px);
   letter-spacing: 0.16em;
@@ -265,12 +265,12 @@
 }
 
 .otroLink:hover {
-  border-bottom-color: rgba(247, 246, 242, 0.6);
+  border-bottom-color: rgba(249, 249, 249, 0.6);
 }
 
 .flecha {
   font-style: normal;
-  color: var(--orange);
+  color: var(--red);
   transition: transform 0.3s ease;
 }
 

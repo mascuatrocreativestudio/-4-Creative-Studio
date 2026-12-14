@@ -24,11 +24,11 @@ import { join } from "node:path";
 
 const ROOT = process.cwd();
 
-const INK = "#090b10";
-const ORANGE = "#ff7524";
-const BLUE = "#27489f";
-const CREAM = "#f5eee4";
-const DIM = "rgba(247, 246, 242, 0.72)";
+const INK = "#1b1b1b";
+const RED = "#e83227";
+const SKY = "#afc0e6";
+const WHITE = "#f9f9f9";
+const DIM = "rgba(249, 249, 249, 0.72)";
 
 const MONO_LINE = "+4 CREATIVE STUDIO";
 const HEADLINE = ["HACEMOS QUE TU MARCA", "ENTRE EN FOCO."];
@@ -86,7 +86,7 @@ async function main() {
           padding: "72px 80px",
           backgroundColor: INK,
           // El mismo campo de gradientes que respira detrás del Hero.
-          backgroundImage: `radial-gradient(85% 95% at -5% 105%, ${ORANGE}8c 0%, ${INK}00 58%), radial-gradient(75% 85% at 105% -5%, ${BLUE}99 0%, ${INK}00 56%)`,
+          backgroundImage: `radial-gradient(85% 95% at -5% 105%, ${RED}b3 0%, ${INK}00 58%), radial-gradient(75% 85% at 105% -5%, ${SKY}80 0%, ${INK}00 56%)`,
         },
         children: [
           { type: "img", props: { src: mark, width: 132, height: 132 } },
@@ -119,7 +119,7 @@ async function main() {
                       fontWeight: 700,
                       lineHeight: 1.08,
                       letterSpacing: "-0.02em",
-                      color: CREAM,
+                      color: WHITE,
                     },
                     children: line,
                   },
@@ -152,7 +152,7 @@ async function main() {
           display: "flex",
           alignItems: "center",
           justifyContent: "center",
-          backgroundColor: ORANGE,
+          backgroundColor: RED,
         },
         children: [{ type: "img", props: { src: mark, width: 148, height: 148 } }],
       },

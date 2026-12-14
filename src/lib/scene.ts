@@ -9,16 +9,16 @@
 
 /** Transform final de cada masa al terminar la timeline del Hero. */
 export const FIELD_DRIFT_END = {
-  orange: { xPercent: 9, yPercent: -7, scale: 0.84 },
-  blue: { xPercent: -8, yPercent: 9, scale: 0.9 },
-  cream: { xPercent: 6, yPercent: -5, scale: 0.72, opacity: 0.55 },
+  red: { xPercent: 9, yPercent: -7, scale: 0.84 },
+  sky: { xPercent: -8, yPercent: 9, scale: 0.9 },
+  pale: { xPercent: 6, yPercent: -5, scale: 0.72, opacity: 0.55 },
   deep: { yPercent: -8, opacity: 0.85 },
 } as const;
 
 /** Escala del símbolo +4 al terminar el Hero. MixSection continúa desde acá. */
 export const MARK_SCALE_END = 0.66;
 
-export type SignTone = "orange" | "blue" | "off";
+export type SignTone = "red" | "sky" | "off";
 
 export type EquationTerm = {
   id: string;
@@ -46,14 +46,14 @@ export const EQUATION_TERMS: EquationTerm[] = [
     id: "identidad",
     index: "02",
     title: "Identidad",
-    sign: "orange",
+    sign: "red",
     items: ["Branding", "Diseño", "Fotografía"],
   },
   {
     id: "contenido",
     index: "03",
     title: "Contenido",
-    sign: "blue",
+    sign: "sky",
     items: ["Social media", "Producción", "Influencers"],
   },
   {
@@ -76,9 +76,9 @@ export const EQUATION_TERMS: EquationTerm[] = [
 
 /** Transform de cada masa al terminar la timeline de MEZCLA. */
 export const FIELD_DRIFT_MIX_END = {
-  orange: { xPercent: 4, yPercent: -3, scale: FIELD_DRIFT_END.orange.scale },
-  blue: { xPercent: -4, yPercent: 4, scale: FIELD_DRIFT_END.blue.scale },
-  cream: { ...FIELD_DRIFT_END.cream },
+  red: { xPercent: 4, yPercent: -3, scale: FIELD_DRIFT_END.red.scale },
+  sky: { xPercent: -4, yPercent: 4, scale: FIELD_DRIFT_END.sky.scale },
+  pale: { ...FIELD_DRIFT_END.pale },
   deep: { yPercent: -13, opacity: FIELD_DRIFT_END.deep.opacity },
 } as const;
 
@@ -264,9 +264,9 @@ export const TRANSFORMATION_PIECES: TransformationPiece[] = [
 
 /** Transform de cada masa al terminar TRANSFORMACIÓN. */
 export const FIELD_DRIFT_TF_END = {
-  orange: { xPercent: 0, yPercent: 2, scale: FIELD_DRIFT_MIX_END.orange.scale },
-  blue: { xPercent: 1, yPercent: 0, scale: FIELD_DRIFT_MIX_END.blue.scale },
-  cream: { ...FIELD_DRIFT_MIX_END.cream },
+  red: { xPercent: 0, yPercent: 2, scale: FIELD_DRIFT_MIX_END.red.scale },
+  sky: { xPercent: 1, yPercent: 0, scale: FIELD_DRIFT_MIX_END.sky.scale },
+  pale: { ...FIELD_DRIFT_MIX_END.pale },
   deep: { yPercent: -4, opacity: FIELD_DRIFT_MIX_END.deep.opacity },
 } as const;
 
