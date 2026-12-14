@@ -111,25 +111,32 @@ export const MIX_DEMOTE = {
    se muestra entera, con su ratio 4:5 intacto. Por eso acá no hay
    objectPosition ni crops: lo único que se decide es el orden de apilado.
 
-   El z sale de la composición real de cada JPG, no del gusto:
+   El z salía de la composición real de cada lámina, y para las seis de marca
+   sigue saliendo de ahí. Las dos de caso ya no: van adelante porque son las
+   únicas que llevan a algún lado. Un collage puede permitirse que se tape una
+   lámina que sólo se mira; no puede permitirse que se tape la única que se
+   puede abrir, y menos ahora, que cada una trae su propio botón dibujado
+   adentro —"Conocé su historia"— y tapado ese botón no existe.
 
    1 IDENTIDAD     la más oscura. Va al fondo: se funde con el universo de
                    MEZCLA y sólo pierde su borde derecho.
-   2 DISTRIBUCIÓN  el caso de los mayoristas. Su peso está en el bloque de
-                   texto del centro —la cifra y la flecha—; lo único que cede
-                   es la nota al pie, que es una aclaración, no el dato.
-   3 EQUIPO        las manos están al centro: pierde el borde inferior.
-   4 ESTUDIO       el laptop con el +4 está abajo a la izquierda, así que lo
+   2 EQUIPO        las manos están al centro: pierde el borde inferior.
+   3 ESTUDIO       el laptop con el +4 está abajo a la izquierda, así que lo
                    que cede es la esquina inferior derecha.
-   5 ESTRATEGIA    tipografía sobre degradado azul: tolera perder un borde.
-   6 CONTENIDO     el rostro es el sujeto fotográfico más fuerte de las ocho.
-                   Sólo cede su margen derecho.
-   7 EXPERIENCIA   el magenta es el único acento cálido del collage y es chico:
-                   va casi adelante para que su tipografía se lea entera.
-   8 DEMANDA       el caso de las consultas. Adelante del todo por dos razones:
-                   su titular cruza la lámina entera y la banda inferior lleva
-                   la flecha, que es la única señal de que se puede entrar.
-                   Tapada, esa señal desaparece.
+   4 ESTRATEGIA    tipografía sobre degradado azul: tolera perder un borde.
+   5 CONTENIDO     el rostro es el sujeto fotográfico más fuerte de las seis
+                   de marca. Sólo cede su margen derecho.
+   6 EXPERIENCIA   el magenta es el único acento cálido del collage y es chico:
+                   lo más adelante que puede ir una lámina de marca, para que
+                   su tipografía se lea entera.
+   7 DISTRIBUCIÓN  caso: Distribuidora Mitre. Subió desde el 2 —estaba detrás
+                   de cinco láminas— al primer lugar que no tapa nadie salvo
+                   el otro caso.
+   8 DEMANDA       caso: El Cajón de las Medias. Adelante del todo, sin nada
+                   encima.
+
+   Las seis de marca conservaron su orden relativo entre sí: sólo bajaron un
+   escalón para hacerle lugar a DISTRIBUCIÓN.
    --------------------------------------------------------------------------- */
 
 export type TransformationTier = "dominant" | "medium" | "satellite";
@@ -169,19 +176,18 @@ export type TransformationPiece = {
    */
   hrefLabel?: string;
   /**
-   * La invitación visible, debajo del label. Es lo único que le avisa al
-   * visitante que esta lámina se puede abrir, y tiene que estar siempre a la
-   * vista: el hover no sirve para descubrir —hay que estar encima para verlo—
-   * y en teléfono directamente no existe.
+   * Una invitación en texto debajo del label, del tipo "Ver el caso →".
    *
-   * Por defecto "Ver el caso". Está acá y no fijo en el componente para poder
-   * cambiar la invitación sin tocar markup.
+   * HOY NINGUNA PIEZA LA USA, y es a propósito: las dos láminas de caso traen
+   * su propio botón dibujado adentro —"Conocé su historia"—, así que agregar
+   * una invitación afuera sería decir lo mismo dos veces a diez píxeles de
+   * distancia. Dos llamadas compitiendo se anulan.
+   *
+   * El mecanismo queda porque sirve para una lámina que NO traiga botón
+   * propio: poniéndole un texto acá, aparece. Sin cta no se dibuja nada.
    */
   cta?: string;
 };
-
-/** Lo que dice la invitación cuando la pieza no define una propia. */
-export const CTA_PIEZA_POR_DEFECTO = "Ver el caso";
 
 export const TRANSFORMATION_PIECES: TransformationPiece[] = [
   {
@@ -190,14 +196,14 @@ export const TRANSFORMATION_PIECES: TransformationPiece[] = [
     label: "Contenido",
     src: "/transformation/transformation-content.jpg",
     alt: "Pieza de contenido: un rostro atravesado por estelas de luz azul y naranja.",
-    z: 6,
+    z: 5,
   },
   {
     id: "demanda",
     tier: "dominant",
     label: "Demanda",
-    src: "/transformation/transformation-caso-consultas.jpg",
-    alt: "Caso: publicar no es lo mismo que vender. Contenido pensado para generar consultas.",
+    src: "/transformation/transformation-caso-medias.webp",
+    alt: "Caso de éxito El Cajón de las Medias: cómo lo logramos, paso a paso.",
     z: 8,
     href: "/casos/el-cajon-de-las-medias",
     hrefLabel: "Ver el caso de El Cajón de las Medias: de estar por cerrar a su mejor mes registrado",
@@ -207,15 +213,15 @@ export const TRANSFORMATION_PIECES: TransformationPiece[] = [
     tier: "medium",
     src: "/transformation/transformation-studio.jpg",
     alt: "Pieza de estudio: un sillón de cuero azul y una notebook con el logo +4 en pantalla.",
-    z: 4,
+    z: 3,
   },
   {
     id: "distribucion",
     tier: "medium",
     label: "Distribución",
-    src: "/transformation/transformation-caso-mayoristas.jpg",
-    alt: "Caso: de 1 cliente mayorista nuevo en seis meses a 20 clientes nuevos por mes.",
-    z: 2,
+    src: "/transformation/transformation-caso-mitre.webp",
+    alt: "Caso de éxito Distribuidora Mitre: el desafío era grande, el resultado fue aún mejor.",
+    z: 7,
     href: "/casos/distribuidora-mitre",
     hrefLabel: "Ver el caso de Distribuidora Mitre: de cero clientes nuevos a 20 por mes",
   },
@@ -232,21 +238,21 @@ export const TRANSFORMATION_PIECES: TransformationPiece[] = [
     tier: "satellite",
     src: "/transformation/transformation-ux.jpg",
     alt: "Pieza de experiencia: una composición tipográfica sobre un degradado magenta.",
-    z: 7,
+    z: 6,
   },
   {
     id: "equipo",
     tier: "satellite",
     src: "/transformation/transformation-team.jpg",
     alt: "Pieza de equipo: manos superpuestas en naranja y azul sobre fondo negro.",
-    z: 3,
+    z: 2,
   },
   {
     id: "estrategia",
     tier: "satellite",
     src: "/transformation/transformation-strategy.jpg",
     alt: "Pieza de estrategia: una composición tipográfica sobre un degradado azul.",
-    z: 5,
+    z: 4,
   },
 ];
 

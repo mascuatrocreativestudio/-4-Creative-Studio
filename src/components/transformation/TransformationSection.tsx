@@ -13,7 +13,6 @@ import {
   MIX_DEMOTE,
   MIX_WORD_END,
   TRANSFORMATION_PIECES,
-  CTA_PIEZA_POR_DEFECTO,
 } from "@/lib/scene";
 import GradientField from "@/components/hero/GradientField";
 import BrandMark from "@/components/hero/BrandMark";
@@ -71,17 +70,21 @@ type Layout = Record<string, { off: Spot; apart: Spot; collage: Spot }>;
    al acercarse pero nunca llegan a cero.
    -------------------------------------------------------------------------- */
 const DESKTOP: Layout = {
+  /* Cede el primer puesto. Era la más grande de las ocho (1,15) y ahora las
+     dos de caso tienen que serlo: si CONTENIDO se quedaba donde estaba, la
+     diferencia con ellas no se leía. Baja a 1,02 y sigue siendo la mayor de
+     las seis de marca. */
   contenido: {
-    off: { x: -0.8, y: 0.1, rot: -2.8, s: 0.9 },
-    apart: { x: -0.194, y: 0.125, rot: -2.2, s: 0.9 },
-    collage: { x: -0.111, y: 0.078, rot: -1, s: 1.15 },
+    off: { x: -0.8, y: 0.1, rot: -2.8, s: 0.8 },
+    apart: { x: -0.194, y: 0.125, rot: -2.2, s: 0.8 },
+    collage: { x: -0.111, y: 0.078, rot: -1, s: 1.02 },
   },
   demanda: {
-    off: { x: 0.84, y: 0.56, rot: -2.6, s: 0.84 },
-    apart: { x: 0.317, y: 0.213, rot: -2.2, s: 0.84 },
+    off: { x: 0.84, y: 0.56, rot: -2.6, s: 0.98 },
+    apart: { x: 0.317, y: 0.213, rot: -2.2, s: 0.98 },
     /* entra un poco para cerrar el vacío que quedaba entre su borde izquierdo
        y CONTENIDO, por debajo del magenta. */
-    collage: { x: 0.165, y: 0.118, rot: 1, s: 1.08 },
+    collage: { x: 0.165, y: 0.118, rot: 1, s: 1.26 },
   },
   estudio: {
     off: { x: 0.82, y: -0.34, rot: 2.8, s: 0.67 },
@@ -90,10 +93,12 @@ const DESKTOP: Layout = {
        el magenta, el laptop naranja y el borde de la verde. */
     collage: { x: 0.137, y: -0.205, rot: 1.2, s: 0.86 },
   },
+  /* El salto más grande de todos: era la cuarta en tamaño (0,8) y pasa a ser
+     la segunda. Es un caso, y un caso no puede ser una lámina de reparto. */
   distribucion: {
-    off: { x: -0.76, y: -0.52, rot: -3, s: 0.624 },
-    apart: { x: -0.401, y: -0.298, rot: -2.4, s: 0.624 },
-    collage: { x: -0.215, y: -0.186, rot: -1.6, s: 0.8 },
+    off: { x: -0.76, y: -0.52, rot: -3, s: 0.94 },
+    apart: { x: -0.401, y: -0.298, rot: -2.4, s: 0.94 },
+    collage: { x: -0.215, y: -0.186, rot: -1.6, s: 1.2 },
   },
   identidad: {
     off: { x: -0.82, y: 0.6, rot: 3, s: 0.59 },
@@ -130,14 +135,14 @@ const DESKTOP: Layout = {
    -------------------------------------------------------------------------- */
 const MOBILE: Layout = {
   contenido: {
-    off: { x: -0.92, y: 0.06, rot: -2.8, s: 0.9 },
-    apart: { x: -0.24, y: 0.05, rot: -2.2, s: 0.9 },
-    collage: { x: -0.115, y: 0.032, rot: -1.4, s: 1.15 },
+    off: { x: -0.92, y: 0.06, rot: -2.8, s: 0.8 },
+    apart: { x: -0.24, y: 0.05, rot: -2.2, s: 0.8 },
+    collage: { x: -0.115, y: 0.032, rot: -1.4, s: 1.02 },
   },
   demanda: {
-    off: { x: 0.66, y: 0.86, rot: -2.6, s: 0.84 },
-    apart: { x: -0.06, y: 0.36, rot: -2.2, s: 0.84 },
-    collage: { x: -0.085, y: 0.256, rot: 1.2, s: 1.08 },
+    off: { x: 0.66, y: 0.86, rot: -2.6, s: 0.98 },
+    apart: { x: -0.06, y: 0.36, rot: -2.2, s: 0.98 },
+    collage: { x: -0.085, y: 0.256, rot: 1.2, s: 1.26 },
   },
   estudio: {
     off: { x: 0.94, y: -0.14, rot: 2.8, s: 0.67 },
@@ -145,9 +150,9 @@ const MOBILE: Layout = {
     collage: { x: 0.24, y: -0.205, rot: 1.4, s: 0.86 },
   },
   distribucion: {
-    off: { x: -0.92, y: -0.5, rot: -3, s: 0.624 },
-    apart: { x: -0.34, y: -0.35, rot: -2.4, s: 0.624 },
-    collage: { x: -0.231, y: -0.276, rot: -1.8, s: 0.8 },
+    off: { x: -0.92, y: -0.5, rot: -3, s: 0.94 },
+    apart: { x: -0.34, y: -0.35, rot: -2.4, s: 0.94 },
+    collage: { x: -0.231, y: -0.276, rot: -1.8, s: 1.2 },
   },
   identidad: {
     off: { x: 0.94, y: 0.5, rot: 3, s: 0.59 },
@@ -301,11 +306,24 @@ export default function TransformationSection() {
         const layout = desktop ? DESKTOP : MOBILE;
         const cluster = desktop ? CLUSTER.desktop : CLUSTER.mobile;
 
-        /* Alto real de la lámina, sin escalar: offsetHeight ignora transforms,
-           así que sirve de base para calcular dónde cae el borde inferior a
-           cualquier escala. */
+        /* Alto de la lámina sin escalar, para saber dónde cae su borde
+           inferior a cualquier escala.
+
+           Se CALCULA, no se mide. Medirlo era un bug silencioso: el alto de
+           .pieceMedia lo da la imagen, las ocho son loading="lazy", y cuando
+           ScrollTrigger resolvía estas posiciones todavía no habían cargado.
+           mediaHeight devolvía 0 y el término se anulaba, así que cada label
+           aterrizaba en el CENTRO de su lámina en vez de 14 px por debajo.
+           Pasaba desapercibido porque un resize lo corregía solo —ahí las
+           imágenes ya estaban— y porque sobre láminas oscuras el label se leía
+           igual. Sobre la foto clara de un caso dejó de leerse.
+
+           El ancho sí es confiable desde el primer frame: lo fija --piece-w en
+           CSS y no depende de ninguna descarga. Y el 4:5 es invariante de la
+           escena: está declarado en el margen negativo de .piece y es
+           requisito de toda lámina que entre al collage. */
         const mediaHeight = (id: string) =>
-          root.querySelector<HTMLElement>(`[data-piece-media='${id}']`)?.offsetHeight ?? 0;
+          (root.querySelector<HTMLElement>(`[data-piece='${id}']`)?.offsetWidth ?? 0) * 1.25;
 
         /* El label NO se escala ni rota con la lámina: la sigue. Y como su
            posición es lineal en (x, y, escala), interpolarla con el mismo ease
@@ -583,9 +601,9 @@ export default function TransformationSection() {
             <p key={piece.id} className={styles.pieceLabel} data-piece-label={piece.id}>
               <span className={styles.labelNombre}>[{piece.label}]</span>
 
-              {piece.href ? (
+              {piece.cta ? (
                 <span className={styles.labelCta}>
-                  {piece.cta ?? CTA_PIEZA_POR_DEFECTO}
+                  {piece.cta}
                   <i className={styles.labelFlecha} aria-hidden="true">
                     →
                   </i>
