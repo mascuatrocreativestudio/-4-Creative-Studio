@@ -70,21 +70,24 @@ type Layout = Record<string, { off: Spot; apart: Spot; collage: Spot }>;
    al acercarse pero nunca llegan a cero.
    -------------------------------------------------------------------------- */
 const DESKTOP: Layout = {
-  /* Cede el primer puesto. Era la más grande de las ocho (1,15) y ahora las
-     dos de caso tienen que serlo: si CONTENIDO se quedaba donde estaba, la
-     diferencia con ellas no se leía. Baja a 1,02 y sigue siendo la mayor de
-     las seis de marca. */
+  /* Cede el primer puesto. Era la más grande de las ocho (1,15): dejándola
+     ahí, las dos de caso sólo podían destacarse agrandando el collage entero.
+
+     Queda en 1,02, empatada con DISTRIBUCIÓN —3 px de diferencia a 1440—,
+     porque después las dos de caso se redujeron un 15% a pedido. Si hiciera
+     falta volver a abrir esa distancia, se baja ACÁ: subir las de caso vuelve
+     a estirar la composición, que es lo que esa reducción vino a corregir. */
   contenido: {
     off: { x: -0.8, y: 0.1, rot: -2.8, s: 0.8 },
     apart: { x: -0.194, y: 0.125, rot: -2.2, s: 0.8 },
     collage: { x: -0.111, y: 0.078, rot: -1, s: 1.02 },
   },
   demanda: {
-    off: { x: 0.84, y: 0.56, rot: -2.6, s: 0.98 },
-    apart: { x: 0.317, y: 0.213, rot: -2.2, s: 0.98 },
+    off: { x: 0.84, y: 0.56, rot: -2.6, s: 0.84 },
+    apart: { x: 0.317, y: 0.213, rot: -2.2, s: 0.84 },
     /* entra un poco para cerrar el vacío que quedaba entre su borde izquierdo
        y CONTENIDO, por debajo del magenta. */
-    collage: { x: 0.165, y: 0.118, rot: 1, s: 1.26 },
+    collage: { x: 0.165, y: 0.118, rot: 1, s: 1.07 },
   },
   estudio: {
     off: { x: 0.82, y: -0.34, rot: 2.8, s: 0.67 },
@@ -93,12 +96,14 @@ const DESKTOP: Layout = {
        el magenta, el laptop naranja y el borde de la verde. */
     collage: { x: 0.137, y: -0.205, rot: 1.2, s: 0.86 },
   },
-  /* El salto más grande de todos: era la cuarta en tamaño (0,8) y pasa a ser
-     la segunda. Es un caso, y un caso no puede ser una lámina de reparto. */
+  /* Era la cuarta de ocho (0,8). Subió a 1,2 y después bajó un 15% a pedido,
+     hasta 1,02. Sigue siendo la segunda, pero a 3 px de CONTENIDO: hoy lo que
+     la vuelve protagonista es el apilado —z 7, no la tapa nadie— más que el
+     tamaño. */
   distribucion: {
-    off: { x: -0.76, y: -0.52, rot: -3, s: 0.94 },
-    apart: { x: -0.401, y: -0.298, rot: -2.4, s: 0.94 },
-    collage: { x: -0.215, y: -0.186, rot: -1.6, s: 1.2 },
+    off: { x: -0.76, y: -0.52, rot: -3, s: 0.8 },
+    apart: { x: -0.401, y: -0.298, rot: -2.4, s: 0.8 },
+    collage: { x: -0.215, y: -0.186, rot: -1.6, s: 1.02 },
   },
   identidad: {
     off: { x: -0.82, y: 0.6, rot: 3, s: 0.59 },
@@ -140,9 +145,9 @@ const MOBILE: Layout = {
     collage: { x: -0.115, y: 0.032, rot: -1.4, s: 1.02 },
   },
   demanda: {
-    off: { x: 0.66, y: 0.86, rot: -2.6, s: 0.98 },
-    apart: { x: -0.06, y: 0.36, rot: -2.2, s: 0.98 },
-    collage: { x: -0.085, y: 0.256, rot: 1.2, s: 1.26 },
+    off: { x: 0.66, y: 0.86, rot: -2.6, s: 0.84 },
+    apart: { x: -0.06, y: 0.36, rot: -2.2, s: 0.84 },
+    collage: { x: -0.085, y: 0.256, rot: 1.2, s: 1.07 },
   },
   estudio: {
     off: { x: 0.94, y: -0.14, rot: 2.8, s: 0.67 },
@@ -150,9 +155,9 @@ const MOBILE: Layout = {
     collage: { x: 0.24, y: -0.205, rot: 1.4, s: 0.86 },
   },
   distribucion: {
-    off: { x: -0.92, y: -0.5, rot: -3, s: 0.94 },
-    apart: { x: -0.34, y: -0.35, rot: -2.4, s: 0.94 },
-    collage: { x: -0.231, y: -0.276, rot: -1.8, s: 1.2 },
+    off: { x: -0.92, y: -0.5, rot: -3, s: 0.8 },
+    apart: { x: -0.34, y: -0.35, rot: -2.4, s: 0.8 },
+    collage: { x: -0.231, y: -0.276, rot: -1.8, s: 1.02 },
   },
   identidad: {
     off: { x: 0.94, y: 0.5, rot: 3, s: 0.59 },
