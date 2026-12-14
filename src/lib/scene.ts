@@ -7,11 +7,18 @@
  * Hero rompería la costura sin avisar.
  */
 
-/** Transform final de cada masa al terminar la timeline del Hero. */
+/**
+ * Transform final de cada masa al terminar la timeline del Hero.
+ *
+ * Las escalas subieron de 0.84 y 0.9 a 1.02 y 1.06. Antes las masas se
+ * encogían al terminar el Hero y arrastraban ese tamaño por MEZCLA y
+ * TRANSFORMACIÓN, que son las dos escenas más largas del sitio: el color
+ * quedaba reducido a dos manchas chicas en los bordes justo donde más rato
+ * pasa el visitante. Ahora el campo se reacomoda sin achicarse.
+ */
 export const FIELD_DRIFT_END = {
-  red: { xPercent: 9, yPercent: -7, scale: 0.84 },
-  sky: { xPercent: -8, yPercent: 9, scale: 0.9 },
-  pale: { xPercent: 6, yPercent: -5, scale: 0.72, opacity: 0.55 },
+  red: { xPercent: 9, yPercent: -7, scale: 1.02 },
+  sky: { xPercent: -8, yPercent: 9, scale: 1.06 },
   deep: { yPercent: -8, opacity: 0.85 },
 } as const;
 
@@ -78,7 +85,6 @@ export const EQUATION_TERMS: EquationTerm[] = [
 export const FIELD_DRIFT_MIX_END = {
   red: { xPercent: 4, yPercent: -3, scale: FIELD_DRIFT_END.red.scale },
   sky: { xPercent: -4, yPercent: 4, scale: FIELD_DRIFT_END.sky.scale },
-  pale: { ...FIELD_DRIFT_END.pale },
   deep: { yPercent: -13, opacity: FIELD_DRIFT_END.deep.opacity },
 } as const;
 
@@ -266,7 +272,6 @@ export const TRANSFORMATION_PIECES: TransformationPiece[] = [
 export const FIELD_DRIFT_TF_END = {
   red: { xPercent: 0, yPercent: 2, scale: FIELD_DRIFT_MIX_END.red.scale },
   sky: { xPercent: 1, yPercent: 0, scale: FIELD_DRIFT_MIX_END.sky.scale },
-  pale: { ...FIELD_DRIFT_MIX_END.pale },
   deep: { yPercent: -4, opacity: FIELD_DRIFT_MIX_END.deep.opacity },
 } as const;
 

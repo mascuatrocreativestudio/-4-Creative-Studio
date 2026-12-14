@@ -101,7 +101,6 @@ export default function MixSection() {
         gsap.set("[data-field-scale]", { scale: 1 });
         gsap.set("[data-blob='red']", FIELD_DRIFT_END.red);
         gsap.set("[data-blob='sky']", FIELD_DRIFT_END.sky);
-        gsap.set("[data-blob='pale']", FIELD_DRIFT_END.pale);
         gsap.set("[data-blob='deep']", FIELD_DRIFT_END.deep);
         gsap.set("[data-node]", { opacity: 1, filter: "blur(0px)", x: 0, y: 0 });
         gsap.set("[data-line]", { strokeDashoffset: 0 });

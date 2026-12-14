@@ -67,9 +67,11 @@
   inset: 0;
   z-index: 2;
   pointer-events: none;
+  /* Mismo criterio que el Hero: el velo cubre sólo donde hay texto, no la
+     pantalla entera, para no apagar las masas de color. */
   background:
-    linear-gradient(to top, rgba(27, 27, 27, 0.62), rgba(27, 27, 27, 0) 46%),
-    linear-gradient(to bottom, rgba(27, 27, 27, 0.34), rgba(27, 27, 27, 0) 28%);
+    radial-gradient(76% 46% at 14% 106%, rgba(27, 27, 27, 0.7) 0%, rgba(27, 27, 27, 0.34) 42%, rgba(27, 27, 27, 0) 78%),
+    linear-gradient(to bottom, rgba(27, 27, 27, 0.74), rgba(27, 27, 27, 0) 13%);
 }
 
 .focusScrim {
@@ -77,7 +79,9 @@
   inset: 0;
   z-index: 3;
   pointer-events: none;
-  background: radial-gradient(120% 90% at 50% 50%, rgba(27, 27, 27, 0.28) 0%, rgba(27, 27, 27, 0.72) 100%);
+  /* De 0.28/0.72 a 0.1/0.4: esta viñeta era la que dejaba gris toda la
+     escena. Ver el comentario largo en Hero.module.css. */
+  background: radial-gradient(120% 90% at 50% 50%, rgba(27, 27, 27, 0.1) 0%, rgba(27, 27, 27, 0.4) 100%);
 }
 
 /* Capa de legibilidad: un gradiente integrado al fondo, no una caja.
@@ -171,7 +175,9 @@
 }
 
 /* ---------------------- PRIMER FRAME DE MEZCLA ---------------------- */
-/* Todo off-white sobre el fondo oscuro. Ningún texto oscuro en esta escena. */
+/* Sobre fondo oscuro. La palabra MEZCLA va en celeste: es el bloque de
+   tipografía más grande de toda la home y el mejor lugar para que el color
+   de marca se vea sin depender del fondo. */
 
 .word {
   position: absolute;
@@ -181,6 +187,7 @@
   margin: 0;
   opacity: 0;
   color: var(--off);
+  text-shadow: 0 1px 12px rgba(27, 27, 27, 0.95), 0 0 3px rgba(27, 27, 27, 0.8);
   font-weight: 700;
   font-size: clamp(72px, 11vw, 190px);
   line-height: 0.86;
@@ -208,7 +215,8 @@
   font-size: clamp(16px, 1.05vw, 19px);
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: rgba(249, 249, 249, 0.82);
+  color: rgba(249, 249, 249, 0.88);
+  text-shadow: 0 1px 12px rgba(27, 27, 27, 0.95), 0 0 3px rgba(27, 27, 27, 0.8);
   transform: translate3d(0, 12px, 0);
 }
 
@@ -220,6 +228,7 @@
   letter-spacing: -0.03em;
   text-transform: uppercase;
   color: var(--off);
+  text-shadow: 0 1px 12px rgba(27, 27, 27, 0.95), 0 0 3px rgba(27, 27, 27, 0.8);
   transform: translate3d(0, 16px, 0);
 }
 
@@ -291,8 +300,8 @@
 
   .scrim {
     background:
-      linear-gradient(to top, rgba(27, 27, 27, 0.72), rgba(27, 27, 27, 0) 52%),
-      linear-gradient(to bottom, rgba(27, 27, 27, 0.42), rgba(27, 27, 27, 0) 24%);
+      radial-gradient(150% 62% at 20% 104%, rgba(27, 27, 27, 0.94) 0%, rgba(27, 27, 27, 0.55) 40%, rgba(27, 27, 27, 0) 70%),
+      linear-gradient(to bottom, rgba(27, 27, 27, 0.78), rgba(27, 27, 27, 0) 13%);
   }
 
   .textScrim {

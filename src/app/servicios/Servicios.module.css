@@ -11,6 +11,11 @@
 
 .page {
   background-color: var(--ink);
+  /* Ver --wash-interior en globals.css: rojo a la izquierda, celeste a la
+     derecha, sólo en la primera pantalla. */
+  background-image: var(--wash-interior);
+  background-repeat: no-repeat;
+  background-size: 100% clamp(540px, 82vh, 940px);
   color: var(--off);
   /* El Header es fijo: el padding de arriba le deja su franja libre. */
   padding: clamp(120px, 20vh, 200px) var(--gutter) clamp(80px, 12vh, 140px);

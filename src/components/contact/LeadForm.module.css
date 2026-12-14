@@ -32,17 +32,18 @@
   font-size: clamp(10px, 0.8vw, 12px);
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  /* 0.64 y no 0.55: el negro nuevo (#1b1b1b) es más claro que el anterior
-     (#090b10), así que la misma alfa rinde menos contraste sobre el blanco.
-     A 0.55 estas etiquetas quedaban en 3.8:1; a 0.64 llegan a 4.8:1. */
-  color: rgba(27, 27, 27, 0.64);
+  /* 0.74 y no 0.55. Dos ajustes encadenados: el negro nuevo (#1b1b1b) es más
+     claro que el anterior (#090b10), y además el cierre dejó de ser blanco y
+     pasó a celeste. Sobre celeste el umbral para llegar a 4.5:1 con negro
+     traslúcido sube a 0.70; a 0.74 queda en 4.9:1. */
+  color: rgba(27, 27, 27, 0.74);
 }
 
 .input {
   width: 100%;
   padding: 6px 0 9px;
   border: 0;
-  border-bottom: 1px solid rgba(27, 27, 27, 0.28);
+  border-bottom: 1px solid rgba(27, 27, 27, 0.38);
   border-radius: 0;
   background-color: transparent;
   font-family: inherit;
@@ -143,9 +144,9 @@
   line-height: 1.5;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  /* Misma corrección que .label. Esta línea es la promesa de qué hacemos con
-     el dato: tiene que poder leerse, aunque vaya discreta. */
-  color: rgba(27, 27, 27, 0.62);
+  /* Misma alfa que .label, y por la misma razón. Esta línea es la promesa de
+     qué hacemos con el dato: tiene que poder leerse, aunque vaya discreta. */
+  color: rgba(27, 27, 27, 0.74);
 }
 
 .error,
@@ -157,7 +158,7 @@
   line-height: 1.7;
   letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: rgba(27, 27, 27, 0.62);
+  color: rgba(27, 27, 27, 0.74);
 }
 
 .exito {
@@ -167,7 +168,7 @@
 
 .errorLink {
   color: var(--ink);
-  border-bottom: 1px solid rgba(27, 27, 27, 0.4);
+  border-bottom: 1px solid rgba(27, 27, 27, 0.5);
 }
 
 @media (max-width: 860px) {

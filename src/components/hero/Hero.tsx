@@ -123,7 +123,6 @@ export default function Hero() {
            tween: coherencia estructural, imposible desincronizar. */
         tl.to("[data-blob='red']", { ...FIELD_DRIFT_END.red, duration: 68 }, 0)
           .to("[data-blob='sky']", { ...FIELD_DRIFT_END.sky, duration: 68 }, 0)
-          .to("[data-blob='pale']", { ...FIELD_DRIFT_END.pale, duration: 68 }, 0)
           .to("[data-blob='deep']", { ...FIELD_DRIFT_END.deep, duration: 68 }, 0)
           .to("[data-field-scale]", { scale: 1, duration: 56 }, 0);
 

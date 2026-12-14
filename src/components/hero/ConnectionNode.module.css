@@ -16,6 +16,12 @@
   font-size: clamp(13px, 1.15vw, 19px);
   letter-spacing: 0.12em;
   color: var(--off);
+  /* Halo oscuro. Estas siete palabras están repartidas por todo el encuadre
+     y ahora el encuadre tiene rojo pleno de un lado y celeste pleno del
+     otro: sin halo, las de la derecha desaparecían sobre el celeste. Es el
+     mismo recurso que ya usan los rótulos de TRANSFORMACIÓN, por la misma
+     razón: texto blanco que tiene que leerse sobre cualquier cosa. */
+  text-shadow: 0 1px 12px rgba(27, 27, 27, 0.95), 0 0 3px rgba(27, 27, 27, 0.8);
   white-space: nowrap;
   opacity: 0;
   filter: blur(14px);

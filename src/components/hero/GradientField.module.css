@@ -44,70 +44,58 @@
   will-change: transform;
 }
 
-/* 1 — masa roja: izquierda / centro.
-   El rojo llega al tope de alfa y el segundo foco sube a 0.78: el campo del
-   Hero es la superficie más grande del sitio y es acá donde la marca tiene
-   que decir de qué color es. El titular blanco cae sobre el borde de esta
-   masa, no sobre su núcleo, y ahí conserva más de 5:1. */
+/* COMPOSICIÓN
+   Dos masas plenas a los costados —roja a la izquierda, celeste a la
+   derecha— y un corredor oscuro en el medio donde vive el +4. Antes había
+   una tercera masa blanca en el centro que "levantaba la zona de mezcla":
+   la saqué. Era justo lo que hacía que el celeste se leyera como un gris
+   lavado en vez de como un color.
+
+   Las dos llegan a alfa 1 en el núcleo. Con mix-blend-mode screen sobre
+   negro la alfa no es opacidad sino saturación —el color que se ve es el
+   color multiplicado por su alfa— así que cualquier valor por debajo de 1
+   devuelve un pastel apagado, no el color del manual. */
+
+/* 1 — masa roja: izquierda.
+   Núcleo corrido al 34% de su propio ancho, o sea bien a la izquierda del
+   encuadre, para dejar libre el centro. */
 .red {
-  left: -16%;
-  top: 16%;
-  width: 88vw;
-  height: 84vh;
+  left: -14%;
+  top: 4%;
+  width: 94vw;
+  height: 98vh;
   transform: rotate(-11deg);
   mix-blend-mode: screen;
   background:
-    radial-gradient(closest-side at 44% 54%, rgba(232, 50, 39, 1), rgba(232, 50, 39, 0.66) 44%, rgba(232, 50, 39, 0) 80%),
-    radial-gradient(closest-side at 74% 26%, rgba(240, 110, 100, 0.78), rgba(232, 50, 39, 0) 74%);
+    radial-gradient(closest-side at 40% 50%, rgba(232, 50, 39, 1) 0%, rgba(232, 50, 39, 1) 20%, rgba(232, 50, 39, 0.82) 44%, rgba(232, 50, 39, 0) 86%),
+    radial-gradient(closest-side at 70% 20%, rgba(240, 110, 100, 0.62), rgba(232, 50, 39, 0) 72%);
 }
 
 /* 2 — masa celeste: derecha.
-   Con mix-blend-mode screen sobre negro la alfa no es opacidad, es
-   saturación: el color que se ve es el color multiplicado por su alfa. A
-   0.62 el celeste se leía gris pizarra y nadie lo habría reconocido como un
-   color de marca; a 0.88 se lee celeste de verdad.
-
-   Pero subir la alfa sola no alcanzaba, y ésta es la parte que importa si
-   alguien vuelve a tocar esto: el núcleo de la masa estaba a la altura del
-   nav, debajo del velo oscuro superior del Hero, que lo apagaba justo donde
-   más color había. Bajarlo (top de -28% a -8%) lo corre a media altura, en
-   la mitad derecha, donde no hay ni titular ni navegación. El velo sigue
-   protegiendo al nav y el celeste queda entero. */
+   Espejo de la roja: núcleo al 66% de su ancho, el mismo desplazamiento
+   hacia afuera. El velo superior del Hero (.scrim) es lo que protege al
+   bloque de navegación; esta masa no tiene que cuidarlo. */
 .sky {
-  right: -22%;
-  top: -8%;
+  right: -14%;
+  top: -2%;
   width: 94vw;
-  height: 92vh;
+  height: 98vh;
   transform: rotate(13deg);
   mix-blend-mode: screen;
   background:
-    radial-gradient(closest-side at 52% 52%, rgba(175, 192, 230, 0.88), rgba(175, 192, 230, 0.5) 46%, rgba(175, 192, 230, 0) 82%),
-    radial-gradient(closest-side at 26% 76%, rgba(198, 212, 240, 0.52), rgba(175, 192, 230, 0) 76%);
+    radial-gradient(closest-side at 60% 50%, rgba(175, 192, 230, 1) 0%, rgba(175, 192, 230, 1) 20%, rgba(175, 192, 230, 0.82) 44%, rgba(175, 192, 230, 0) 86%),
+    radial-gradient(closest-side at 30% 76%, rgba(198, 212, 240, 0.55), rgba(175, 192, 230, 0) 72%);
 }
 
-/* 3 — masa clara: zona de mezcla entre el rojo y el celeste.
-   Probé ponerle el amarillo del manual y no va: la masa 4 es verde inglés y
-   se pinta encima sin screen, así que amarillo + verde daba una mancha oliva
-   justo detrás del +4. Neutra cumple su única función, que es levantar la
-   zona donde las otras dos se cruzan. */
-.pale {
-  left: 20%;
-  top: 30%;
-  width: 62vw;
-  height: 58vh;
-  transform: rotate(-4deg);
-  mix-blend-mode: screen;
-  background:
-    radial-gradient(closest-side at 50% 48%, rgba(249, 249, 249, 0.22), rgba(249, 249, 249, 0.07) 48%, rgba(249, 249, 249, 0) 76%);
-}
-
-/* 4 — profundidad en verde inglés, muy suave */
+/* 3 — profundidad en verde inglés.
+   Única masa que NO va en screen: se pinta encima y oscurece. Baja de 0.6 a
+   0.42 porque a 0.6 apagaba la mitad inferior de las dos masas de color. */
 .deep {
   left: -12%;
   bottom: -34%;
   width: 124vw;
   height: 86vh;
-  opacity: 0.6;
+  opacity: 0.3;
   background:
     radial-gradient(closest-side at 50% 38%, rgba(1, 53, 55, 0.95), rgba(1, 53, 55, 0) 76%);
 }
@@ -124,23 +112,20 @@
   .focused {
     filter: blur(3px);
   }
+  /* En vertical las dos masas no pueden estar una al lado de la otra: no hay
+     ancho. Se apilan — roja arriba, celeste abajo — y el +4 queda sobre la
+     costura, que es la zona más oscura de las dos. */
   .red {
-    left: -34%;
-    top: 20%;
+    left: -28%;
+    top: -6%;
     width: 150vw;
-    height: 62vh;
+    height: 60vh;
   }
   .sky {
-    right: -40%;
-    top: -14%;
+    right: -34%;
+    top: 36%;
     width: 155vw;
-    height: 64vh;
-  }
-  .pale {
-    left: -6%;
-    top: 34%;
-    width: 100vw;
-    height: 40vh;
+    height: 62vh;
   }
   .deep {
     width: 160vw;

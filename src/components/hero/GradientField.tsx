@@ -24,9 +24,6 @@ function Composition() {
       <div className={styles.layer} data-parallax data-depth="0.72">
         <div className={`${styles.mass} ${styles.sky}`} data-blob="sky" />
       </div>
-      <div className={styles.layer} data-parallax data-depth="0.9">
-        <div className={`${styles.mass} ${styles.pale}`} data-blob="pale" />
-      </div>
       <div className={styles.layer} data-parallax data-depth="0.35">
         <div className={`${styles.mass} ${styles.deep}`} data-blob="deep" />
       </div>

@@ -5,8 +5,16 @@
    jacking: después de cuatro escenas coreografiadas, el final tiene que ser
    un lugar donde quedarse quieto.
 
-   Hereda el universo claro de FOCO para que el corte no exista: FOCO termina
-   en off-white y esto empieza en off-white.
+   Hereda el universo claro de FOCO, pero no su blanco: FOCO termina en
+   off-white y el cierre entra en celeste. Es el único bloque de color pleno
+   del sitio que ocupa una pantalla entera, y está puesto donde más falta
+   hacía. Las cuatro escenas anteriores son oscuras y el cierre era una
+   pantalla blanca con una banda roja y poco más: el color de marca llegaba
+   al final como un detalle. Ahora el final ES el color.
+
+   Celeste y no rojo porque el cierre es casi todo texto: negro sobre celeste
+   da 9.4:1 y negro sobre rojo apenas 4.03:1. El rojo sigue estando, en la
+   banda del titular, y los dos colores conviven en la misma pantalla.
    --------------------------------------------------------------------------- */
 
 .contact {
@@ -17,7 +25,7 @@
   align-items: center;
   min-height: 100svh;
   padding: clamp(90px, 15vh, 170px) var(--gutter) clamp(40px, 7vh, 80px);
-  background-color: var(--off);
+  background-color: var(--sky);
   color: var(--ink);
 }
 
@@ -78,14 +86,11 @@
 }
 
 /* ---------------------------------- CTA ------------------------------------ */
-/* Rectángulo editorial, ahora lleno de celeste. Era un borde fino en ink, y
-   sobre una pantalla blanca el único color que quedaba en toda la sección
-   era la banda roja. Relleno, el cierre muestra los dos colores de la casa
-   juntos: la banda roja arriba y el botón celeste abajo.
-
-   Celeste de fondo con texto ink da 9.4:1, bastante más que el 4.03:1 que
-   daría el mismo botón en rojo: acá el color protagonista además se lee.
-   En hover se invierte a ink, como antes. Sin pill, sin glow, sin bounce. */
+/* Rectángulo editorial. Pasó por tres versiones en una tarde: filete negro
+   sobre blanco, relleno de celeste, y ésta. Las dos primeras eran respuestas
+   a un cierre blanco; cuando la superficie entera pasó a celeste, un botón
+   celeste desaparecía y uno blanco volvía a meter blanco. Queda el filete,
+   ahora rojo. En hover se invierte a ink. Sin pill, sin glow, sin bounce. */
 
 .cta {
   display: inline-flex;
@@ -93,8 +98,13 @@
   gap: 0.7em;
   margin-top: clamp(38px, 6.5vh, 76px);
   padding: clamp(16px, 1.5vw, 22px) clamp(26px, 2.6vw, 44px);
-  background-color: var(--sky);
-  border: 1px solid var(--sky);
+  /* Transparente, con filete rojo. No lleva relleno propio porque un
+     rectángulo blanco sobre el celeste sería justo lo que el celeste vino a
+     sacar; el rojo del filete pone a los dos colores de marca a 20 píxeles
+     uno del otro. El texto va en negro —9.4:1 sobre celeste—, no en rojo,
+     que sobre celeste da 2.3:1. */
+  background-color: transparent;
+  border: 1px solid var(--red);
   border-radius: 2px;
   font-family: var(--font-mono), monospace;
   font-size: clamp(13px, 1.05vw, 17px);
@@ -151,14 +161,14 @@
   display: inline-block;
   max-width: 100%;
   padding-bottom: 3px;
-  border-bottom: 1px solid rgba(27, 27, 27, 0.25);
+  border-bottom: 1px solid rgba(27, 27, 27, 0.35);
   font-family: var(--font-mono), monospace;
   font-size: clamp(11px, 0.85vw, 14px);
   letter-spacing: 0.16em;
   text-transform: uppercase;
   /* El mail es largo: que parta por caracteres antes que desbordar. */
   overflow-wrap: anywhere;
-  color: rgba(27, 27, 27, 0.62);
+  color: rgba(27, 27, 27, 0.74);
   transition: color 0.3s ease, border-color 0.3s ease;
 }
 
@@ -182,7 +192,7 @@
      más acá empuja la sección fuera de la pantalla. */
   margin-top: clamp(18px, 2.4vh, 28px);
   padding-top: clamp(15px, 2vh, 22px);
-  border-top: 1px solid rgba(27, 27, 27, 0.18);
+  border-top: 1px solid rgba(27, 27, 27, 0.26);
   font-family: var(--font-mono), monospace;
   font-size: clamp(11px, 0.85vw, 14px);
   letter-spacing: 0.16em;
